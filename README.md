@@ -487,4 +487,4 @@ _This list's curated entries are never paid placements._ Want your tool featured
 
 ## License
 
-[![CC0](https://licensebuttons.net/p/zero/1.0/80x15.png)](LICENSE) — released under [CC0](LICENSE). Public domain; remix freely.
+Released under the [MIT License](LICENSE).
