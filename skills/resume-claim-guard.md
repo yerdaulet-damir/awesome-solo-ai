@@ -1,36 +1,30 @@
-# Resume Claim Guard: keep resume claims inside facts you can defend
+# Resume Claim Guard
+
+A reference for a skill that helps tailor a resume to a job description while keeping every claim within facts the candidate confirms.
 
 ## Source and supported agents
 
-- Repository: https://github.com/korey2028-prog/resume-claim-guard
-- Skill file: https://github.com/korey2028-prog/resume-claim-guard/blob/main/SKILL.md
+- Repository: [korey2028-prog/resume-claim-guard](https://github.com/korey2028-prog/resume-claim-guard)
+- Skill source: [SKILL.md at the reviewed commit](https://github.com/korey2028-prog/resume-claim-guard/blob/aff5af787198ec2093e485b7041c79484ffd1ef5/SKILL.md)
 - License: MIT
-- Supported agents I document: Claude Code, Codex, WorkBuddy, and web LLMs via `PROMPT.md`.
+- Documented targets: Claude Code, Codex, WorkBuddy and web LLMs through `PROMPT.md`.
 
-## When to use it
+## What it does
 
-Use it when you have a job description and want a tailored resume that will survive interview follow-ups. It asks what you actually did before it writes, caps verbs to the evidence, and previews likely interview questions.
+It asks about the candidate's actual role, delivery stage, evidence for numbers and dates before drafting. The workflow maps resume claims to confirmed facts, flags unsupported or overstated claims, and prepares interview follow-up questions. It does not estimate hiring odds or contact employers.
 
-Use a different approach if you only need an ATS keyword score or a one-click rewrite with no fact check.
+## Install and privacy
 
-## Install and access
+The author documents cloning the repository into the agent's skills directory. Web-chat users can paste `PROMPT.md` and a job description. The skill says it makes no separate API calls; however, resume text, job descriptions and answers pasted into a chat are still sent to that model provider. Use redacted or fictional material when appropriate.
 
-Author's instructions: clone the repo into the agent's skills directory, for example `~/.claude/skills/resume-claim-guard` or `~/.codex/skills/resume-claim-guard`. Web-chat users can paste `PROMPT.md` and then the job description. The skill itself needs no separate API key and calls no external service, but your agent still sends what you paste (job description, resume, answers about your experience) to its own model provider, as with any prompt. Use a redacted or sample resume if that matters to you. Supporting files live in `references/`, `templates/`, `examples/`, and `platforms/`.
+Read the `SKILL.md` and linked reference files before installing. The repository is MIT-licensed, but installing a skill gives its instructions influence over your agent's behavior.
 
-## Example I tried
+## Example and limits
 
-Walkthrough: [`examples/jd-to-interview`](https://github.com/korey2028-prog/resume-claim-guard/tree/main/examples/jd-to-interview). It uses a fictional student and a fictional AI product-operations internship, not a real person's resume. Read in this order: `jd.md` (the job) → `resume-old.md` (an AI-inflated sample resume) → `conversation.md` (the intake questions) → `facts.md` (the confirmed fact list) → `resume-targeted.md` (the rewrite, with each line mapped to a fact ID).
+The upstream repository includes a fictional resume example where an unlaunched prototype and imported records had been overstated as a launched product serving 120 users. The skill author submitted this reference; the example is from the author's own repository, not an independent evaluation. Check its claims against your own records and confirm the final wording yourself.
 
-One before/after claim from that example, translated from Chinese:
+## Review notes
 
-| | Claim |
-|---|---|
-| Before (`resume-old.md`) | "Developed and launched an AI event sign-up tool… served 120 users." |
-| Confirmed fact `F-07`, `F-09` (`facts.md`) | A prototype generated with ChatGPT, never launched, tried only by the candidate and two roommates. 120 is the number of past sign-up records used as test imports, not users. |
-| After (`resume-targeted.md`) | "Used ChatGPT to generate a sign-up form and stats page prototype; wrote the requirements and tested it by hand… Test-imported 120 past sign-up records; the prototype was only tried by me and two roommates." |
+Reviewed 1 December 2026 at upstream commit `aff5af787198ec2093e485b7041c79484ffd1ef5`. The skill's instructions emphasize user-confirmed facts and do not request credentials or external actions. This is a source review, not a guarantee about future changes.
 
-The audit in the same example also catches "led" where the candidate was one of six editors, and a "60% read-rate increase" the candidate could not source, which is dropped. I am the author, so these are the repository's own examples, not an independent test.
-
-## Test notes and attribution
-
-Last reviewed against repo `main` (commit `42406b9d9511705ec798922ac5d8e4b0c4f35505`, 2026-10-31). I am the author of the skill. AI-assisted drafting of this page was reviewed by me.
+[Skills index](README.md) · [Contribution guide](../CONTRIBUTING.md)

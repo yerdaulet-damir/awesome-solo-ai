@@ -283,12 +283,16 @@ A **Claude skill** is a reusable `.claude/skills` folder (markdown + scripts) th
 - [claude-seo](skills/claude-seo.md) — full SEO/GEO suite: technical audit, schema, E-E-A-T, backlinks, AI-search optimization, PDF reports. 🔓
 - [NotFair](https://github.com/nowork-studio/NotFair) — Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. 🔓
 
+### Writing & career
+- [Resume Claim Guard](skills/resume-claim-guard.md) — a reference for a skill that checks resume claims against facts the candidate confirms. The upstream skill is MIT-licensed; review its instructions before installing. 🔓
+
 ### Code quality & anti-slop
 - [ponytail](skills/ponytail.md) — anti-over-engineering skill that makes the agent "think like the laziest senior dev"; ~54% less code on average. 🔓
 - [redpen](https://github.com/yerdaulet-damir/redpen) — anti-slop *copywriting* skill: the old ad man with the red pen, every line must pass three questions (can I visualize it / falsify it / can nobody else say it) before it ships. Kills adjective-slop in headlines, landing pages, and taglines. 🔓
 - [superpowers](skills/superpowers.md) — plan-first, TDD agentic framework (brainstorm → plan → subagent execution → review). 🔓
 - [workkit](https://github.com/ITW-Creative-Works/workkit) - Claude Code plugin that runs GitHub Issues as a delivery pipeline: skills to triage, spec, build, review and ship each issue, checked by guard hooks and a scout, worker and verifier agent crew. 🆓
 - [Context7](skills/context7.md) — injects up-to-date library docs so the agent stops hallucinating stale APIs. 🧩 🔓
+- [Vibe security checklist](tools/vibe-security-checklist.md) — MIT security rules, config templates and a local bundle scanner for AI-built web apps. Its hosted scanner is separate; it receives the target URL, sends page-use telemetry to its operator and offers paid remediation. 🔓
 
 ### Official Anthropic skills
 - [Anthropic Skills](https://github.com/anthropics/skills) — `pdf`, `docx`, `xlsx`, `pptx`, `mcp-builder`, `security-review`, and more. 🔓
