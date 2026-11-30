@@ -289,6 +289,7 @@ A **Claude skill** is a reusable `.claude/skills` folder (markdown + scripts) th
 - [superpowers](skills/superpowers.md) — plan-first, TDD agentic framework (brainstorm → plan → subagent execution → review). 🔓
 - [workkit](https://github.com/ITW-Creative-Works/workkit) - Claude Code plugin that runs GitHub Issues as a delivery pipeline: skills to triage, spec, build, review and ship each issue, checked by guard hooks and a scout, worker and verifier agent crew. 🆓
 - [Context7](skills/context7.md) — injects up-to-date library docs so the agent stops hallucinating stale APIs. 🧩 🔓
+- [Vibe security checklist](tools/vibe-security-checklist.md) — MIT security rules, config templates and a local bundle scanner for AI-built web apps. Its hosted scanner is separate; it receives the target URL, sends page-use telemetry to its operator and offers paid remediation. 🔓
 
 ### Official Anthropic skills
 - [Anthropic Skills](https://github.com/anthropics/skills) — `pdf`, `docx`, `xlsx`, `pptx`, `mcp-builder`, `security-review`, and more. 🔓
