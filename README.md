@@ -283,6 +283,9 @@ A **Claude skill** is a reusable `.claude/skills` folder (markdown + scripts) th
 - [claude-seo](skills/claude-seo.md) — full SEO/GEO suite: technical audit, schema, E-E-A-T, backlinks, AI-search optimization, PDF reports. 🔓
 - [NotFair](https://github.com/nowork-studio/NotFair) — Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. 🔓
 
+### Writing & career
+- [Resume Claim Guard](skills/resume-claim-guard.md) — a reference for a skill that checks resume claims against facts the candidate confirms. The upstream skill is MIT-licensed; review its instructions before installing. 🔓
+
 ### Code quality & anti-slop
 - [ponytail](skills/ponytail.md) — anti-over-engineering skill that makes the agent "think like the laziest senior dev"; ~54% less code on average. 🔓
 - [redpen](https://github.com/yerdaulet-damir/redpen) — anti-slop *copywriting* skill: the old ad man with the red pen, every line must pass three questions (can I visualize it / falsify it / can nobody else say it) before it ships. Kills adjective-slop in headlines, landing pages, and taglines. 🔓
