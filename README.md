@@ -156,6 +156,7 @@ One API key, many models. The backbone of any solo AI app — swap providers wit
 - [Fal.ai](https://fal.ai) — the go-to fast inference host for image/video/audio models (Flux, Kling, etc.). 🔌
 - [Replicate](https://replicate.com) — run and fine-tune thousands of open models via one API; great for media. 🔌
 - [AI/ML API](https://aimlapi.com) — 400+ models across text, image, video, audio, and music in one key. 🔌 🆓
+- [Straitly](https://straitly.ai) — one OpenAI-compatible API key for 100+ models including Claude, GPT, Gemini, Grok and DeepSeek; 40% off each provider's list price on most models, billed per token from prepaid credits with no subscription and no free tier, and failed requests are not billed. Requests go to the third-party provider serving each model and fall under its retention terms ([privacy policy](https://straitly.ai/privacy)). The MCP server can start billable requests. 🔌 🧩
 - [Groq](https://groq.com), [Hyperbolic](https://hyperbolic.xyz), [Novita](https://novita.ai), [Featherless](https://featherless.ai) — additional low-cost open-model hosts worth a look. 🔌
 - [Eden AI](https://www.edenai.co) — GDPR-native EU aggregator across text, OCR, speech, translation. 🔌 🆓
 
