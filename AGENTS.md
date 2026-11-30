@@ -8,7 +8,7 @@ This repository publishes practical AI guides, coding-agent skill references, pl
 - New guides, skills and playbooks are welcome, including those by first-time contributors. Use `.github/CONTRIBUTION_TEMPLATES/` as a starting structure and remove unused prompts.
 - A tool submission needs a working use case, evidence, costs/access limits and a difference from existing entries. Disclose affiliations. A reachable landing page alone is insufficient.
 - AI-assisted drafts are welcome. Separate observed results from suggested steps and untested claims. Never claim someone ran a workflow unless it actually ran.
-- Skills live upstream under their own licenses. Document the source, supported agent, installation and needed access; do not copy incompatible licensed material into this CC0 repository.
+- Skills live upstream under their own licenses. Document the source, supported agent, installation and needed access; do not copy incompatible licensed material into this MIT-licensed repository.
 - Add new pages to their directory index and root `llms.txt`. Use absolute URLs in the machine-readable index. Keep featured README routes selective.
 
 ## Validation and publication
