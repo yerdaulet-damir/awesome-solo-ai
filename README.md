@@ -264,6 +264,7 @@ Model Context Protocol servers let your agent *do things*, not just chat. These 
 - [RestoSignals](https://restosignals.com) — finds US restaurants and bars 1-6 months before they open from public liquor-license, food-permit and business filings, scored with owner contact; remote MCP server and REST API, free API key. 🔌 🧩 🆓
 - [ScraperSocial](https://scrapersocial.com/mcp/) — public social media data (profiles, posts, comments, search, video transcripts) from TikTok, Instagram, LinkedIn, YouTube, X, Reddit and 30+ platforms over one REST API or a remote MCP server; 100 free signup credits, then from $5/mo. 🔌 🧩
 - [PlaceCall](https://voygr.tech/placecall/) — your agent phones US businesses to book tables and appointments, ask questions or get quotes, and gets back the outcome, transcript and recording; remote MCP server and REST API, 250 free calls with a new API key (up to 25 a day on the free tier), then paid per outcome. 🔌 🧩
+- [MimikFlow](https://mimikflow.com/features/mcp) — remote MCP at `https://mimikflow.com/api/mcp` (OAuth 2.1, 82 tools) for the MimikFlow AI SDR: ask your agent which hot leads came in (buying signals, post engagers, profile visitors), who to call first, which replies to approve and which meetings got booked across LinkedIn, email and WhatsApp. Included in the paid Pro and Agency plans (from 97 EUR/mo) and the 14-day free trial. 🧩
 
 **More MCP servers:** [docs, search, data, email, and deploy servers worth wiring up in 2026](mcp/trending-2026.md).
 
