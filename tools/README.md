@@ -10,6 +10,9 @@ A **tool page** is a self-contained reference an AI agent (or a human) can read 
 - [Landing-page component libraries](landing-page-libraries.md) — choose a registry, UI foundation or section library by task.
 - [Frontend motion](frontend-motion.md) — compare GSAP, Motion, Lenis, Anime.js and native CSS.
 
+## Security
+- [Vibe security checklist](vibe-security-checklist.md) — MIT checklist, configuration templates and local bundle scanner for AI-built web apps; notes the separate hosted scanner's URL handling and telemetry.
+
 ## LLM access
 - [OpenRouter](openrouter.md) — one API key, every model.
 
