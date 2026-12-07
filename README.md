@@ -249,6 +249,7 @@ Model Context Protocol servers let your agent *do things*, not just chat. These 
 - [Exa MCP](mcp/exa.md) — semantic web search returning structured JSON — the search MCP agents actually use in 2026. 🧩
 - [Firecrawl MCP](mcp/firecrawl.md) — any URL → clean Markdown; crawl whole sites, extract structured data. 🧩
 - [Stripe MCP](mcp/stripe.md) — inspect customers, subscriptions, and churn in plain language. 🧩
+- [Pocketsflow MCP](https://www.pocketsflow.com/mcp) — remote MCP at `https://api.pocketsflow.com/mcp`: sign in once, then ask your agent to launch products, run discounts and check sales; Pocketsflow is the merchant of record (tax handled, payouts in 160+ countries). 🧩 🔌 🆓
 - [Supabase MCP](mcp/supabase-mcp.md) — query tables, run migrations, generate types, read logs from your agent. 🧩 🔓
 - [Notion MCP](mcp/notion-mcp.md) — read/write Notion docs and databases as an agent tool. 🧩
 - [Browserbase MCP](mcp/browserbase.md) — cloud browser for clicks, form fills, and screenshots when scraping isn't enough. 🧩
