@@ -270,6 +270,7 @@ Model Context Protocol servers let your agent *do things*, not just chat. These 
 - [looot](https://looot.ai) — one API key and prepaid balance for 2,500+ data endpoints (work emails, phones, company enrichment, Google SERP, web pages) over a remote MCP server; pay per call, no free tier. 🔌 🧩
 - [Kleap](https://kleap.co/mcp) — hosted MCP (OAuth, 34 tools) and `npx kleap-cli` stdio server to create, edit, and publish websites. 🔌 🧩 🔓
 - [Ginta](https://ginta.app/website-builder-mcp/) — hosted MCP at `https://ginta.app/mcp` (OAuth, 19 tools) that publishes small-business websites with working contact forms, bookings, an online shop and a blog run by Ginta, live on a ginta.page subdomain; free plan, custom domains on paid plans. Closed source. 🧩 🆓
+- [MEDIAPRONET MCP](https://mediapronet.com/mcp) — hosted read-only remote MCP at `https://mediapronet.com/api/mcp` (Streamable HTTP, no API key, no account) that lets your agent search the MEDIAPRONET launch directory of newly shipped startups, SaaS tools and online products, read full listing profiles, find alternatives to a product and see what is trending, so you can check competitors before you build. Paid (Verified) listings come first in search results. 🧩 🆓
 
 - [VideoGen MCP](https://videogen.io/videogen-mcp) — create videos, generate media, remix projects and export MP4s; requires VideoGen API access and paid generation credits. 🔌 🧩
 
