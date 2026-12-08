@@ -270,6 +270,7 @@ Model Context Protocol servers let your agent *do things*, not just chat. These 
 - [ScraperSocial](https://scrapersocial.com/mcp/) — public social media data (profiles, posts, comments, search, video transcripts) from TikTok, Instagram, LinkedIn, YouTube, X, Reddit and 30+ platforms over one REST API or a remote MCP server; 100 free signup credits, then from $5/mo. 🔌 🧩
 - [PlaceCall](https://voygr.tech/placecall/) — your agent phones US businesses to book tables and appointments, ask questions or get quotes, and gets back the outcome, transcript and recording; remote MCP server and REST API, 250 free calls with a new API key (up to 25 a day on the free tier), then paid per outcome. 🔌 🧩
 - [No Stairs Please MCP](https://nostairsplease.com/mcp) — hosted remote MCP server (`https://nostairsplease.com/mcp`) for touring musicians and agents to search live-music venues across all 50 US states, DC, and British Columbia, plan tour routes, check booking contacts, and inspect venue access details; free search, optional account for reveals. 🔌 🧩 🆓
+- [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) — search, filter and compare 55 custom plush manufacturers by MOQ, lead time, OEM/ODM and claimed certifications, then draft an RFQ (`rfq_draft` prompt); local stdio via `npx -y plushsource-mcp`, bundled dataset compiled from each maker's website by the independent directory [PlushSource](https://plushsource.com), no API key. 🧩 🆓 🔓
 
 **More MCP servers:** [docs, search, data, email, and deploy servers worth wiring up in 2026](mcp/trending-2026.md).
 
