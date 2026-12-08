@@ -63,4 +63,4 @@ The key integration is YouTube Data API v3. Create a Google Cloud project, enabl
 - [playbooks/faceless-content-factory.md](../playbooks/faceless-content-factory.md) — full faceless content playbook
 
 ---
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._

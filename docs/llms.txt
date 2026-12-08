@@ -1,13 +1,16 @@
 # Awesome Solo AI
 
-> Practical AI guides, coding-agent skills, playbooks and tool references for solo builders making products and content.
+> An open knowledge base for AI agents: open-source tools, agent skills (SKILL.md), MCP servers, guides and playbooks for Claude Code, Codex, Gemini CLI, Cursor and other coding agents, grouped by task with setup, costs and limits.
 
 This index links to source pages. Read the relevant page and current upstream documentation before recommending a setup; listing here is not a guarantee that a service fits every task.
 
 ## Start with a task
 
 - [Guides](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/README.md): Task-based tutorials for frontend design, automation, media workflows and reviewing AI-generated code.
-- [Skills library](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/README.md): Coding-agent skill references grouped by task, with upstream sources and setup notes. Check supported agents before installing.
+- [Skills library](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/README.md): Agent skills (SKILL.md) for Claude Code, Codex, Gemini CLI and Cursor grouped by task (writing and editing, copywriting, SEO/GEO, animation, video, design, code quality, security, token cost), with a quick-pick table, upstream sources and setup notes. Check supported agents before installing. Web version: https://yerdaulet-damir.github.io/awesome-solo-ai/agent-skills/
+- [AI animation skills website](https://yerdaulet-damir.github.io/awesome-solo-ai/claude-animation-skills/): Claude Code and Codex animation skills — anidoodle, motion-skills, video-shotcraft and other code-drawn animation and Remotion skills compared by task.
+- [SEO and GEO skills website](https://yerdaulet-damir.github.io/awesome-solo-ai/seo-geo-skills/): Claude Code, Codex and Cursor SEO and AI-search (GEO/AEO) skills, citation trackers, llms.txt and schema tools.
+- [Marketing and copywriting skills website](https://yerdaulet-damir.github.io/awesome-solo-ai/marketing-skills/): marketing, copywriting, positioning and solopreneur skills for Claude Code, Codex and Cursor, plus MCP servers for live data.
 - [Playbooks](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/playbooks/README.md): Workflows for building products, repurposing content and launching, with linked tools and instructions.
 - [Free Solo AI Stack](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/free-solo-ai-stack.md): Free tiers and open-source options for a solo product. Check current limits in the linked upstream documentation.
 - [Frontend design website](https://yerdaulet-damir.github.io/awesome-solo-ai/frontend-design/): Read the frontend resource guide with section navigation or its linked Markdown source.
@@ -25,11 +28,16 @@ This index links to source pages. Read the relevant page and current upstream do
 
 ## Coding-agent skills and plugins
 - [mblode/agent-skills](https://github.com/mblode/agent-skills): Open-source collection of agent skills for UI audits, typography, documentation, PR review, and releases; installable with the skills CLI. Open.
+- [taste-skill](https://github.com/Leonxlnx/taste-skill): MIT agent skill for website art direction (palettes, heroes, real product UI, hover layer) with a headless-browser gate that fails generic layouts; Claude Code, Codex and other SKILL.md agents. Open.
 - [ui-ux-pro-max](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/ui-ux-pro-max.md): design-intelligence skill, 50+ styles/161 palettes, coherent design system from one prompt. Open.
 - [frontend-design](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/frontend-design.md): Anthropic skill that forces a deliberate aesthetic, kills AI-slop UI. Open.
 - [scroll-world](https://github.com/oso95/scroll-world): agent skill that turns any brand into a scrollable 3D world with scroll-driven camera fly-throughs. Open.
 - [claude-seo](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/claude-seo.md): full SEO/GEO suite — audit, schema, backlinks, AI-search optimization. Open.
-- [NotFair](https://github.com/nowork-studio/NotFair): Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. Open.
+- [NotFair](https://github.com/nowork-studio/notfair-plugin): Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. Open.
+- [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude): GEO-first SEO skill for Claude Code — citability scoring, AI-crawler access, platform-specific fixes for ChatGPT, Perplexity and AI Overviews, PDF report. Open.
+- [marketingskills](https://github.com/coreyhaines31/marketingskills): Corey Haines' marketing skill pack for Claude Code and other agents — CRO, copywriting, SEO, analytics, growth engineering. Open.
+- [Claude animation skills](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/claude-animation-skills.md): anidoodle, motion-skills, video-shotcraft, claude-animation-skills, stickman-video-director, claude-animated-shorts, anything2explainer, oil-motion and reanimate compared by task; code-drawn illustration, Remotion promos, faceless Shorts and explainers from Claude Code. Open.
+- [anidoodle](https://github.com/alexgreensh/anidoodle): Apache-2.0 agent skill that draws hand-drawn illustrations, loops and scored films as code in 32 styles; renders PNG, GIF, MP4 and HTML identically on every run. Open.
 - [ponytail](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/ponytail.md): anti-over-engineering skill, ~54% less code, "think like the laziest senior dev". Open.
 - [redpen](https://github.com/yerdaulet-damir/redpen): anti-slop copywriting skill for Claude Code, Cursor, Cline & Copilot. The old ad man with the red pen: every line must pass three questions — can I visualize it, can I falsify it, can nobody else say it — before it ships. Kills adjective-slop in headlines, landing pages, taglines. Open.
 - [superpowers](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/superpowers.md): plan-first TDD agentic framework. Open.
@@ -244,7 +252,7 @@ This index links to source pages. Read the relevant page and current upstream do
 
 
 ## Marketing, SEO & Social from Claude
-- [Marketing from Claude Code](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/marketing-from-claude.md): trending marketing, SEO, and social skills plus MCP servers a solo builder runs from Claude Code (marketingskills by Corey Haines, ai-marketing-skills by Eric Siu, seo-skills by SE Ranking, Firecrawl, DataForSEO). Open.
+- [Marketing from Claude Code](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/marketing-from-claude.md): trending marketing, SEO, and social skills plus MCP servers a solo builder runs from Claude Code (marketingskills by Corey Haines, ai-marketing-skills by Eric Siu, seo-skills by SE Ranking, Firecrawl, DataForSEO), plus copywriting and positioning skills (boring-marketing-skills, ai-copywriter, redpen, wondelai, founder-skill) and solopreneur skills (opc-skills, goose-skills, aso-skills, app-store-screenshots). Open.
 
 ## AI Video Editing from Claude
 - [AI video editing repos](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/ai-video-editing-repos.md): how to edit or make video from Claude, MCP servers and pipelines (Kinocut, pireel, OpenMontage, MoneyPrinterTurbo, Remotion, HyperFrames). Open.
@@ -259,7 +267,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Open-source AI agents](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/agents/oss-agents.md): self-hostable agents and frameworks (OpenClaw, Hermes by Nous Research, opencode, OpenHands, Cline, LangGraph, CrewAI, Pydantic AI, smolagents). Open.
 
 ## SEO & GEO Tools
-- [SEO and GEO tools](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/seo-geo-tools.md): skills and MCP servers to rank in Google and get cited by AI engines (SE Ranking seo-skills, GEO Optimizer, DataForSEO MCP, AutoGEO, llms.txt generator). Open.
+- [SEO and GEO tools](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/seo-geo-tools.md): skills and MCP servers to rank in Google and get cited by AI engines (claude-seo, geo-seo-claude, Illyism seo-skills, claude-blog, gtm-engineer-skills, elmo, GEOInflow, SE Ranking seo-skills, GEO Optimizer, DataForSEO MCP, AutoGEO, llms.txt generator), with an SEO vs GEO vs AEO FAQ. Open.
 - [LLM Pulse](https://llmpulse.ai/): tracks brand mentions, citations, sentiment, and competitor share of voice across AI search engines. API, MCP.
 - [Robot Speed](https://www.robot-speed.com/mcp): hosted SEO and AI-visibility MCP. OAuth endpoint has 39 tools; /api/mcp/free is no-auth and has 12. API, MCP, Free, Open.
 - [LogNorm](https://lognorm.com): hosted MCP server that gives Claude Code, Codex and Cursor a ranked backlog of SEO and AI-visibility fixes, content and research for your site; OAuth, no API keys. Free plan, paid from $99/mo. MCP, Free.

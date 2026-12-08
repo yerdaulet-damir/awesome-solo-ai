@@ -62,4 +62,4 @@ Three practices eliminate most hallucinations. First, instruct the model explici
 - [build/your-own-ai-saas.md](./your-own-ai-saas.md) — add billing and auth to turn the chatbot into a product
 
 ---
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._

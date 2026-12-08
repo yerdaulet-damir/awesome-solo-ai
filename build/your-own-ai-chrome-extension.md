@@ -63,4 +63,4 @@ Missing or vague privacy policy (required for any extension that handles user da
 - [skills/mcp-builder.md](../skills/mcp-builder.md) — if you want to turn your extension's backend into a reusable MCP
 
 ---
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._

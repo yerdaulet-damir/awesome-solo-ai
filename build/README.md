@@ -31,4 +31,4 @@ If you are not sure where to start: [Build Your Own AI SaaS](./your-own-ai-saas.
 - [Skills](../skills/README.md) — Claude Code skills that accelerate the build steps in these guides
 
 ---
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._

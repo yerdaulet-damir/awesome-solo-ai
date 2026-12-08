@@ -62,4 +62,4 @@ Create a file at `app/api/tts/route.ts`. Inside, receive the text from the reque
 - [playbooks/faceless-content-factory.md](../playbooks/faceless-content-factory.md) — using voice generation in a content pipeline
 
 ---
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._

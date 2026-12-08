@@ -63,4 +63,4 @@ GitHub Actions is the zero-infrastructure option: create a workflow YAML file wi
 - [playbooks/vibe-code-mvp-weekend.md](../playbooks/vibe-code-mvp-weekend.md) — building fast with Claude Code as the driver
 
 ---
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._

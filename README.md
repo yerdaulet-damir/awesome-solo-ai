@@ -1,10 +1,10 @@
 # Awesome Solo AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-Practical AI guides, coding-agent skills, playbooks and tools for solo builders making products and content.
+An open knowledge base for AI agents: open-source tools, agent skills, MCP servers, guides and playbooks for **Claude Code, Codex, Gemini CLI, Cursor** and other coding agents. Every entry links to its source and notes setup, costs and limits, so you (or your agent) can pick what to use by task.
 
 Choose a task below, follow the linked material, and contribute what you learned. First-time contributors can improve an existing guide, share a working skill, or document a workflow they have tried. [Contribution guide](CONTRIBUTING.md).
 
-_Updated: October 2026._
+_Updated: December 2026._
 
 If this saves you time, stars and sharing a useful guide are much appreciated. Fork the repo when you want to adapt a workflow or contribute a change.
 
@@ -16,7 +16,7 @@ If this saves you time, stars and sharing a useful guide are much appreciated. F
 - [Guides](#guides)
 - [Skills](#skills)
 - [Playbooks](#playbooks)
-- [Use with Claude Code, Codex or Cursor](#use-with-claude-code-codex-or-cursor)
+- [Use with Claude Code, Codex, Gemini CLI or Cursor](#use-with-claude-code-codex-gemini-cli-or-cursor)
 - [Contribute a workflow or improvement](CONTRIBUTING.md)
 
 <details>
@@ -34,7 +34,7 @@ If this saves you time, stars and sharing a useful guide are much appreciated. F
 - [Music & Sound Effects](#music--sound-effects)
 - [Image Generation & Editing](#image-generation--editing)
 - [MCP Servers](#mcp-servers)
-- [Claude Skills & Plugins](#claude-skills--plugins)
+- [Agent Skills & Plugins](#agent-skills--plugins)
 - [Agent Memory & Knowledge](#agent-memory--knowledge)
 - [AI Coding Agents](#ai-coding-agents)
 - [Automation & Agent Frameworks](#automation--agent-frameworks)
@@ -60,7 +60,9 @@ If this saves you time, stars and sharing a useful guide are much appreciated. F
 | --- | --- | --- |
 | Build a distinctive website | [Frontend design guide](guides/cinematic-frontend-not-slop.md) · [Read on the website](https://yerdaulet-damir.github.io/awesome-solo-ai/frontend-design/) | Design references, component libraries, GSAP, Motion and frontend skills |
 | Build and review a product with a coding agent | [SaaS build playbook](playbooks/solo-saas-with-claude.md) | A build loop with browser verification and code review |
-| Choose or use a coding-agent skill | [Skills library](skills/README.md) | Task-specific instructions, source links and setup notes |
+| Choose or use a coding-agent skill | [Agent skills by task](skills/README.md) · [Read on the website](https://yerdaulet-damir.github.io/awesome-solo-ai/agent-skills/) | SEO/GEO, copywriting, animation, video, design and code skills, with install commands |
+| Get cited by ChatGPT and Perplexity | [SEO and GEO skills](distribution/seo-geo-tools.md) | Audit skills, AI-citation trackers, llms.txt and schema tools |
+| Make animation or video from code | [AI animation skills](skills/claude-animation-skills.md) | anidoodle, Remotion and motion-graphics skills compared |
 | Automate a recurring task | [Automation guide](guides/automations-without-code.md) | Workflow tools and examples to adapt to your own process |
 | Repurpose content | [Content repurposing playbook](playbooks/content-repurposing-flywheel.md) | A workflow for turning source material into several formats |
 | Compare costs before choosing tools | [Free solo AI stack](free-solo-ai-stack.md) | Free tiers and open-source options, with limits to check |
@@ -101,7 +103,7 @@ Use a playbook for a workflow involving several steps or tools. [Browse all play
 - [Build in public: tools and playbook for GitHub, X, and Reddit](playbooks/build-in-public.md)
 
 
-## Use with Claude Code, Codex or Cursor
+## Use with Claude Code, Codex, Gemini CLI or Cursor
 
 Give your agent the [machine-readable index](llms.txt) and a specific task:
 
@@ -269,11 +271,12 @@ Model Context Protocol servers let your agent *do things*, not just chat. These 
 
 **Registries to discover more:** [Official MCP Registry](https://github.com/modelcontextprotocol/registry) · [Smithery](https://smithery.ai) · [mcp.so](https://mcp.so) · [PulseMCP](https://www.pulsemcp.com) · [Glama](https://glama.ai/mcp/servers)
 
-## Claude Skills & Plugins
+## Agent Skills & Plugins
 
-A **Claude skill** is a reusable `.claude/skills` folder (markdown + scripts) that teaches Claude Code a repeatable workflow you can invoke by name. These are the trending ones solo builders install in 2026. **→ Full pages in [`skills/`](skills/).**
+An **agent skill** is a folder with a `SKILL.md` file (markdown + optional scripts) that teaches a coding agent a repeatable workflow. The format started in Claude Code and is now read by Codex, Gemini CLI, Cursor, GitHub Copilot and others; `npx skills add <owner>/<repo>` installs most of them for the agent you use. **→ [Skills by task](skills/README.md)**.
 
 ### Design & frontend
+- [taste-skill](https://github.com/Leonxlnx/taste-skill) — art-direction skill that gives coding agents design taste: dealt palettes and heroes, real product UI, a hover layer and a browser gate that fails templated pages. 🔓
 - [mblode/agent-skills](https://github.com/mblode/agent-skills) — Open-source collection of agent skills for UI audits, typography, documentation, PR review, and releases; installable with the skills CLI. 🔓
 - [ui-ux-pro-max](skills/ui-ux-pro-max.md) — design-intelligence skill: 50+ styles, 161 palettes, 57 font pairings, picks a coherent design system from one prompt. 🔓
 - [frontend-design](skills/frontend-design.md) — Anthropic's official skill that bans generic fonts and forces a deliberate aesthetic, killing AI-slop UI. 🔓
@@ -281,7 +284,13 @@ A **Claude skill** is a reusable `.claude/skills` folder (markdown + scripts) th
 
 ### SEO & growth
 - [claude-seo](skills/claude-seo.md) — full SEO/GEO suite: technical audit, schema, E-E-A-T, backlinks, AI-search optimization, PDF reports. 🔓
-- [NotFair](https://github.com/nowork-studio/NotFair) — Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. 🔓
+- [NotFair](https://github.com/nowork-studio/notfair-plugin) — Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. 🔓
+- [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) — GEO-first audit: citability scoring, AI-crawler access and platform-specific fixes for ChatGPT, Perplexity and AI Overviews. 🔓
+- [marketingskills](https://github.com/coreyhaines31/marketingskills) — the most-installed marketing skill pack: CRO, copywriting, SEO, analytics. More in [Marketing from Claude Code](distribution/marketing-from-claude.md) and [SEO and GEO tools](distribution/seo-geo-tools.md). 🔓
+
+### Animation & video
+- [Claude animation skills](skills/claude-animation-skills.md) — anidoodle, motion-skills, video-shotcraft, Remotion and stickman skills compared by task: illustrations, promos, faceless Shorts, explainers. 🔓
+- [anidoodle](https://github.com/alexgreensh/anidoodle) — hand-drawn illustrations, loops and scored films written as code, in 32 styles; identical on every render. 🔓
 
 ### Writing & career
 - [Resume Claim Guard](skills/resume-claim-guard.md) — a reference for a skill that checks resume claims against facts the candidate confirms. The upstream skill is MIT-licensed; review its instructions before installing. 🔓
@@ -353,6 +362,7 @@ Start with [How to Build Beautiful Websites Without AI Slop](guides/cinematic-fr
 - [Design inspiration, fonts and icons](guides/cinematic-frontend-not-slop.md#web-design-inspiration-and-live-references) — Awwwards, Landing Love, Codrops, type references and icon families.
 - [scroll-craft](https://github.com/nateherkai/scroll-craft) — agent workflow and supporting tools for scroll-driven websites, responsive composition and visual verification. 🔓
 - [scroll-world](https://github.com/oso95/scroll-world) — builds a continuous scene/video journey scrubbed by scroll; generated media may require paid services. 🔓
+- [oil-motion](https://github.com/oil-oil/oil-motion) — agent skill for scroll- and cursor-driven web animation. For illustration and video animation, see [Claude animation skills](skills/claude-animation-skills.md). 🔓
 - [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) and [ui-ux-pro-max](skills/ui-ux-pro-max.md) — agent instructions and design references; use them with a concrete brief and rendered-page review.
 
 ## Backend, Deploy & Analytics

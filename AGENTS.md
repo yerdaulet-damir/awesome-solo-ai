@@ -1,6 +1,6 @@
 # Working on Awesome Solo AI
 
-This repository publishes practical AI guides, coding-agent skill references, playbooks and tool references for solo builders. Read `CONTRIBUTING.md` before preparing a contribution. Use the root `llms.txt` to find the relevant page, then read that page and current upstream documentation.
+This repository is an open knowledge base for AI agents: guides, agent skill references, MCP servers, playbooks and open-source tool references for Claude Code, Codex, Gemini CLI, Cursor and other coding agents. Read `CONTRIBUTING.md` before preparing a contribution. Use the root `llms.txt` to find the relevant page, then read that page and current upstream documentation.
 
 ## Contributions
 
