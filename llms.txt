@@ -108,6 +108,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Pixwit](https://pixwit.ai): multi-model text/image-to-video and image generation. Free.
 - [pitchboom.io](https://pitchboom.io): motion-design video ads from a product URL or brief.
 - [MiaReel](https://miareel.com): zero-prompt image-to-video with 9:16 templates and motion control; free welcome credits. Free.
+- [Seedance Now](https://seedancenow.com): multi-model text/image-to-video studio (Seedance 2.5, Kling 4.0, Wan 3.0), up to 30s at 1080p; 5 free credits on signup. Free tier.
 
 ## AI Avatars & Talking Heads
 - [HeyGen](https://heygen.com): avatar/spokesperson video from text; voice clone. API, MCP, Free.

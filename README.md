@@ -181,6 +181,7 @@ Text-to-video and image-to-video — the tools creators use for shorts, ads, and
 - [Pixwit](https://pixwit.ai) — multi-model text-to-video and image-to-video with effect templates and image gen. 🆓
 - [pitchboom.io](https://pitchboom.io) — motion-design video ads from a product URL or short brief, with script, storyboard, voice-over and music.
 - [MiaReel](https://miareel.com) — zero-prompt image-to-video studio: one photo becomes a natural clip, plus 9:16 viral templates and Kling 4.0 motion control; 20 free welcome credits, $4.99 one-time pack, no subscription. 🆓
+- [Seedance Now](https://seedancenow.com) — multi-model text/image-to-video studio (Seedance 2.5, Kling 4.0, Wan 3.0), up to 30s at 1080p; 5 free credits on signup. 🆓
 
 ## AI Avatars & Talking Heads
 
