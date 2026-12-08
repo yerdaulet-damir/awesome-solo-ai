@@ -363,6 +363,7 @@ Give your agent a persistent brain beyond the codebase. **→ Full pages in [`me
 - [Orbi](https://github.com/orbi-build/orbi) — self-hosted coding agent for GitHub repos: label an issue `ai-ready` and it writes the code, opens a PR, has an independent review session check it against the issue's acceptance criteria, merges, and tags a release. 🔓 🆓
 - [Sillage](https://github.com/MarlBurroW/sillage) - self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine, with server-side sessions that outlive the client, full-text search across conversations, an IDE panel (files, editor, diffs, terminal), worktrees, and an installable PWA; single Docker container. 🧩 🆓 🔓
 - [doany](https://doany.ai) — AI company builder: describe a business in plain words and it builds and hosts the website and product, takes Stripe payments, and helps with marketing and support. Free plan limited to 5 daily credits (up to 30/month); Pro from $25/month. 🆓
+- [Sqwakie](https://sqwakie.si/) — one live dashboard, on desktop and phone, for every Claude Code and Codex session across your machines: working, waiting on you or stuck, sub-agents as their own rows, and how much of each Claude, Codex and Kimi plan is left before it resets. Machines connect peer to peer with no account; Apple Silicon Macs and Linux, pre-release, FSL license (source-available). 🆓
 
 ## Automation & Agent Frameworks
 
