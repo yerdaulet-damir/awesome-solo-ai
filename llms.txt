@@ -278,6 +278,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Wavegrain](https://wavegrain.com): makes TikTok slideshows and Instagram carousels for a brand from its own photos, then schedules and posts them or exports a ZIP or MP4. Hosted MCP server at https://wavegrain.com/api/mcp (OAuth or access key; the agent posts only after the user confirms). Paid plans only. API, MCP.
 - [Drevon](https://www.drevon.dev): Mac app that runs Claude Code or Codex agents in a browser with your existing logins (LinkedIn, Sales Navigator, Reddit) to research prospects and accounts, with MCP connectors for CRM, enrichment and outreach tools such as HubSpot, Clay and Smartlead; results saved as CSV, JSON or Markdown. Free.
 - [RadarMakers](https://radarmakers.com): free launchpad where indie products get upvotes, comments and ratings on idea, execution, design and value. Free.
+- [ThreadFox](https://threadfox.vip): Reddit outreach run by Claude or Codex in your own Chrome; reads each subreddit's rules, drafts posts and replies you approve, posts once and rechecks each post. Free tier.
 
 
 

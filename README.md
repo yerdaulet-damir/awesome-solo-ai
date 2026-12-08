@@ -452,6 +452,7 @@ Building is half the job — this is how a solo builder gets users. **Where to l
 - [AltoRank](https://altorank.co) — SEO content software for keyword research, site readiness checks and drafts with sources for human review; [self-hosted](https://github.com/AltoRank/altorank) under AGPL-3.0 or hosted, with an official MCP server. 🧩 🔓
 - [SEO and GEO tools](distribution/seo-geo-tools.md), skills and MCP servers to rank in Google and get cited by ChatGPT and Perplexity.
 - [Drevon](https://www.drevon.dev) — Mac app that runs Claude Code or Codex agents in a browser with your existing logins (LinkedIn, Sales Navigator, Reddit) to research prospects and accounts, with MCP connectors for CRM, enrichment and outreach tools such as HubSpot, Clay and Smartlead; results saved as CSV, JSON or Markdown. 🆓
+- [ThreadFox](https://threadfox.vip) — Reddit outreach run by Claude or Codex in your own Chrome: reads each subreddit's rules, drafts posts and replies you approve, posts once and rechecks each post. 🧩 🆓
 
 **Make the content**
 - [Faceless content factory](playbooks/faceless-content-factory.md) — turn the [video](#video-generation), [voice](#voice-tts--cloning), and [avatar](#ai-avatars--talking-heads) tools above into a posting machine.
