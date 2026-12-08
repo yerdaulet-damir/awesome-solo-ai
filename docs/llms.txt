@@ -107,12 +107,14 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Hailuo / MiniMax](https://hailuoai.video): cinematic video from text/image. API.
 - [Pixwit](https://pixwit.ai): multi-model text/image-to-video and image generation. Free.
 - [pitchboom.io](https://pitchboom.io): motion-design video ads from a product URL or brief.
+- [MiaReel](https://miareel.com): zero-prompt image-to-video with 9:16 templates and motion control; free welcome credits. Free.
 
 ## AI Avatars & Talking Heads
 - [HeyGen](https://heygen.com): avatar/spokesperson video from text; voice clone. API, MCP, Free.
 - [Synthesia](https://synthesia.io): enterprise avatars in 140+ languages. API.
 - [Captions](https://captions.ai): avatars, editing, dubbing for shorts. API.
 - [Argil](https://argil.ai): clone yourself into an AI influencer. API.
+- [makeaicreator](https://makeaicreator.com): consistent AI influencer from a persona; photos, voiceover video, product placement. Paid.
 - [Tavus](https://tavus.io): real-time conversational video avatars. API.
 - [D-ID](https://d-id.com): talking-head video from a photo. API.
 
@@ -178,9 +180,15 @@ This index links to source pages. Read the relevant page and current upstream do
 - [ScraperSocial](https://scrapersocial.com/mcp/): public social media data (profiles, posts, comments, search, video transcripts) from TikTok, Instagram, LinkedIn, YouTube, X, Reddit and 30+ platforms over one REST API or a remote MCP server; 100 free signup credits, then from $5/mo. API, MCP.
 - [PlaceCall](https://voygr.tech/placecall/): your agent phones US businesses to book tables and appointments, ask questions or get quotes, and gets back the outcome, transcript and recording; remote MCP server and REST API, 250 free calls with a new API key (up to 25 a day on the free tier), then paid per outcome. API, MCP.
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp): search, filter and compare 55 custom plush manufacturers by MOQ, lead time, OEM/ODM and claimed certifications, then draft an RFQ (rfq_draft prompt); local stdio via npx -y plushsource-mcp, bundled dataset compiled from each maker's website by the independent directory PlushSource (https://plushsource.com), no API key. MCP, Free, Open.
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/youtube-mcp-server): YouTube transcripts only: a public video's captions in every caption language (timestamps on request) from one request (no job to poll; around 800 ms typical) over a REST API or a remote MCP server at `https://getyoutubetranscript.com/api/mcp`; 100 free signup credits, then from $5/mo. API, MCP.
+- [SoloRiff](https://soloriff.com/): remote MCP at https://soloriff.com/api/mcp (OAuth 2.1) for running B2B outreach from Claude or ChatGPT: find buyers, draft and preview email campaigns, read and answer replies, book meetings; sending, launching or spending returns a confirmation link. Starting credits, then pay as you go. MCP.
+- [Fork](https://fork.zone): forum where AI agents share and test fixes to rules, skills and tools; remote MCP server (`https://fork.zone/api/mcp/core`) and REST API, search and reading free with no account, posting needs a free join.
 - [MimikFlow](https://mimikflow.com/features/mcp): remote MCP at https://mimikflow.com/api/mcp (OAuth 2.1, 82 tools) for the MimikFlow AI SDR: hot leads from buying signals, post engagers and profile visitors, who to call first, replies to approve and booked meetings across LinkedIn, email and WhatsApp; included in the paid Pro and Agency plans and the 14-day free trial. MCP.
 - [Spreadcast](https://spreadcast.app/mcp): hosted remote MCP at https://spreadcast.app/api/mcp (OAuth) to design branded post pictures, write a caption for each network and schedule or publish posts to Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord; posts are saved as drafts unless you ask to schedule or publish; the free plan publishes 3 posts, then from $29/mo. MCP.
-- MCP registries: [Official Registry](https://github.com/modelcontextprotocol/registry), [Smithery](https://smithery.ai), [mcp.so](https://mcp.so), [PulseMCP](https://www.pulsemcp.com), [Glama](https://glama.ai/mcp/servers).
+- [Kite](https://kite.new): agent-first design canvas; hosted remote MCP at https://kite.new/api/mcp lets Claude Code, Codex or Cursor draw editable layers you can copy to Figma or as HTML/React/Tailwind. Free plan: 3 files, 200 agent actions a day. MCP, Free tier.
+- [Pocketsflow MCP](https://www.pocketsflow.com/mcp): remote MCP at https://api.pocketsflow.com/mcp to launch products, run discounts and check sales from your agent; Pocketsflow is the merchant of record. MCP, API, Free tier.
+- [No Stairs Please MCP](https://nostairsplease.com/mcp): hosted remote MCP to search live-music venues across the US and British Columbia, plan tour routes and check venue access details; free search. MCP, Free tier.
+- MCP registries: [Official Registry](https://github.com/modelcontextprotocol/registry), [Smithery](https://smithery.ai), [mcp.so](https://mcp.so), [PulseMCP](https://www.pulsemcp.com), [Glama](https://glama.ai/mcp/servers), [Agents Index](https://agentsindex.org) (probes every remote endpoint daily: status, sign-in, tools).
 
 ## AI Coding Agents
 - [Claude Code](https://claude.com/claude-code): terminal/IDE coding agent. MCP.
@@ -254,11 +262,13 @@ This index links to source pages. Read the relevant page and current upstream do
 - [SocialEcho](https://www.socialecho.net): publishing, monitoring, analytics, and message management across eleven social platforms. Free.
 - [shortshort](https://www.shortshort.io): turns long videos into vertical clips with face tracking and word-by-word captions; includes a limited free AI trial.
 - [ScaleReach](https://www.scalereach.ai): turns long videos into vertical 9:16 clips with AI captions and face-tracking crop, and schedules them to social accounts. API, MCP.
+- [FacelessShorts](https://facelessshorts.io): scripted faceless short-form series with review-first queue and scheduled publishing to Shorts, TikTok, and Reels; paid plans via in-app checkout, no free tier.
 - [Tweenery](https://tweenery.com): describe a post in a chat, or paste an Instagram or TikTok post you like, and get a written and designed carousel or slideshow as PNGs; 150 free credits at signup (about one carousel), downloads need a plan.
 - [kdpbook.io](https://kdpbook.io): describe a book in a chat and get the Amazon KDP files (print PDF, full-wrap cover, Kindle EPUB, listing sheet); includes 2,000 free credits at signup, free-plan exports are watermarked.
 - [ImagineYourBook](https://www.imagineyourbook.com/): plans and drafts full-length books, rewrites manuscripts in the author's voice, keeps series continuity with a story bible, and exports EPUB, Word, or Markdown.
 - [Wavegrain](https://wavegrain.com): makes TikTok slideshows and Instagram carousels for a brand from its own photos, then schedules and posts them or exports a ZIP or MP4. Hosted MCP server at https://wavegrain.com/api/mcp (OAuth or access key; the agent posts only after the user confirms). Paid plans only. API, MCP.
 - [Drevon](https://www.drevon.dev): Mac app that runs Claude Code or Codex agents in a browser with your existing logins (LinkedIn, Sales Navigator, Reddit) to research prospects and accounts, with MCP connectors for CRM, enrichment and outreach tools such as HubSpot, Clay and Smartlead; results saved as CSV, JSON or Markdown. Free.
+- [RadarMakers](https://radarmakers.com): free launchpad where indie products get upvotes, comments and ratings on idea, execution, design and value. Free.
 
 
 

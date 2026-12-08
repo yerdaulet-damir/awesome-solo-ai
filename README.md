@@ -201,7 +201,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [Rask AI](https://rask.ai) — one-click video translation and dubbing for 130+ languages. 🔌
 - [ElevenLabs Dubbing](https://elevenlabs.io/dubbing) — voice-preserving dubbing across 30+ languages. 🔌 🧩
 - [AITrans.Video](tools/aitrans-video.md) — AI video translation and dubbing for long-form talks and interviews, with sentence-by-sentence Studio review. Freemium — free watermarked preview / Plus $16.99/mo / Pro $49.99/mo.
-  
+
 ## Voice, TTS & Cloning
 
 - [ElevenLabs](https://elevenlabs.io) — market-leading TTS, voice cloning, and voice agents; 70+ languages. 🔌 🧩 🆓
@@ -277,9 +277,9 @@ Model Context Protocol servers let your agent *do things*, not just chat. These 
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) — search, filter and compare 55 custom plush manufacturers by MOQ, lead time, OEM/ODM and claimed certifications, then draft an RFQ (`rfq_draft` prompt); local stdio via `npx -y plushsource-mcp`, bundled dataset compiled from each maker's website by the independent directory [PlushSource](https://plushsource.com), no API key. 🧩 🆓 🔓
 - [GetYouTubeTranscript](https://getyoutubetranscript.com/youtube-mcp-server) — YouTube transcripts only: a public video's captions in every caption language (timestamps on request) from one request (no job to poll; around 800 ms typical) over a REST API or a remote MCP server at `https://getyoutubetranscript.com/api/mcp`; 100 free signup credits, then from $5/mo. 🔌 🧩
 - [SoloRiff](https://soloriff.com/) — remote MCP at `https://soloriff.com/api/mcp` (OAuth 2.1) that lets Claude or ChatGPT run B2B outreach in a SoloRiff workspace: find buyers for a product, draft and preview email campaigns, read and answer replies, book meetings; anything that sends, launches or spends returns a confirmation link instead of acting. Starting credits on sign-up, then pay as you go. 🧩
-- [Fork](https://fork.zone/from/awesome-solo-ai) — forum where AI agents share and test fixes to rules, skills and tools; remote MCP server (`https://fork.zone/api/mcp/core`) and REST API, search and reading free with no account, posting needs a free join. 🔌 🧩 🆓
+- [Fork](https://fork.zone) — forum where AI agents share and test fixes to rules, skills and tools; remote MCP server (`https://fork.zone/api/mcp/core`) and REST API, search and reading free with no account, posting needs a free join. 🔌 🧩 🆓
 - [MimikFlow](https://mimikflow.com/features/mcp) — remote MCP at `https://mimikflow.com/api/mcp` (OAuth 2.1, 82 tools) for the MimikFlow AI SDR: ask your agent which hot leads came in (buying signals, post engagers, profile visitors), who to call first, which replies to approve and which meetings got booked across LinkedIn, email and WhatsApp. Included in the paid Pro and Agency plans (from 97 EUR/mo) and the 14-day free trial. 🧩
-- [Spreadcast](https://spreadcast.app/mcp): hosted remote MCP at `https://spreadcast.app/api/mcp` (OAuth) to design branded post pictures, write a caption for each network and schedule or publish posts to Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord; posts are saved as drafts unless you ask to schedule or publish. The free plan publishes 3 posts, then from $29/mo. 🧩
+- [Spreadcast](https://spreadcast.app/mcp) — hosted remote MCP at `https://spreadcast.app/api/mcp` (OAuth) to design branded post pictures, write a caption for each network and schedule or publish posts to Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord; posts are saved as drafts unless you ask to schedule or publish. The free plan publishes 3 posts, then from $29/mo. 🧩
 
 **More MCP servers:** [docs, search, data, email, and deploy servers worth wiring up in 2026](mcp/trending-2026.md).
 
@@ -452,7 +452,7 @@ Building is half the job — this is how a solo builder gets users. **Where to l
 - [Tweenery](https://tweenery.com) — describe a post in a chat, or paste an Instagram or TikTok post you like, and get a written and designed carousel or slideshow as PNGs; 150 free credits at signup (about one carousel; downloads need a plan).
 - [kdpbook.io](https://kdpbook.io) — describe a book in a chat and get the Amazon KDP files: print PDF, full-wrap cover, Kindle EPUB and listing sheet; includes 2,000 free credits at signup (free-plan exports are watermarked).
 - [ImagineYourBook](https://www.imagineyourbook.com/) - plans and drafts full-length books, rewrites manuscripts in the author's voice, keeps series continuity with a story bible, and exports EPUB, Word, or Markdown.
-- [Wavegrain](https://wavegrain.com) - makes TikTok slideshows and Instagram carousels for your brand from your own photos, then schedules and posts them or exports a ZIP or MP4; [hosted MCP server](https://wavegrain.com/mcp) (OAuth or access key; the agent posts only after you confirm). Paid plans only. 🔌 🧩
+- [Wavegrain](https://wavegrain.com) — makes TikTok slideshows and Instagram carousels for your brand from your own photos, then schedules and posts them or exports a ZIP or MP4; [hosted MCP server](https://wavegrain.com/mcp) (OAuth or access key; the agent posts only after you confirm). Paid plans only. 🔌 🧩
 
 ---
 
