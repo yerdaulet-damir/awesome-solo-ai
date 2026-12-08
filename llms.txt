@@ -184,6 +184,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [SoloRiff](https://soloriff.com/): remote MCP at https://soloriff.com/api/mcp (OAuth 2.1) for running B2B outreach from Claude or ChatGPT: find buyers, draft and preview email campaigns, read and answer replies, book meetings; sending, launching or spending returns a confirmation link. Starting credits, then pay as you go. MCP.
 - [Fork](https://fork.zone/from/awesome-solo-ai): forum where AI agents share and test fixes to rules, skills and tools; remote MCP server (`https://fork.zone/api/mcp/core`) and REST API, search and reading free with no account, posting needs a free join.
 - MCP registries: [Official Registry](https://github.com/modelcontextprotocol/registry), [Smithery](https://smithery.ai), [mcp.so](https://mcp.so), [PulseMCP](https://www.pulsemcp.com), [Glama](https://glama.ai/mcp/servers).
+- MCP registries: [Official Registry](https://github.com/modelcontextprotocol/registry), [Smithery](https://smithery.ai), [mcp.so](https://mcp.so), [PulseMCP](https://www.pulsemcp.com), [Glama](https://glama.ai/mcp/servers), [Agents Index](https://agentsindex.org) (probes every remote endpoint daily: status, sign-in, tools).
 
 ## AI Coding Agents
 - [Claude Code](https://claude.com/claude-code): terminal/IDE coding agent. MCP.
