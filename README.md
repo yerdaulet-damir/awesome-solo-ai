@@ -308,6 +308,7 @@ An **agent skill** is a folder with a `SKILL.md` file (markdown + optional scrip
 - [NotFair](https://github.com/nowork-studio/notfair-plugin) — Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. 🔓
 - [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) — GEO-first audit: citability scoring, AI-crawler access and platform-specific fixes for ChatGPT, Perplexity and AI Overviews. 🔓
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) — the most-installed marketing skill pack: CRO, copywriting, SEO, analytics. More in [Marketing from Claude Code](distribution/marketing-from-claude.md) and [SEO and GEO tools](distribution/seo-geo-tools.md). 🔓
+- [ai-agency-os-starter](https://github.com/CalebAnderson-Coder/ai-agency-os-starter) — Claude Code skills for freelancers and small agencies with several clients: one folder and CLAUDE.md per client, a scope-guard that checks each request against SCOPE.md and drafts a priced change order without sending it, and a quick-quote pricing skill. Installs as a plugin or with `npx skills add`. 🔓
 
 ### Animation & video
 - [Claude animation skills](skills/claude-animation-skills.md) — anidoodle, motion-skills, video-shotcraft, Remotion and stickman skills compared by task: illustrations, promos, faceless Shorts, explainers. 🔓

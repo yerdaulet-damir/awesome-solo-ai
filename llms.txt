@@ -47,6 +47,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Vibe security checklist](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/vibe-security-checklist.md): MIT rules, configuration templates and local bundle scanner for AI-built web apps; it does not provide a Claude Code skill. The separate hosted scanner receives the target URL, sends page-use telemetry to its operator and offers paid remediation. Open.
 - [Resume Claim Guard](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/resume-claim-guard.md): reference for an MIT-licensed skill that grounds resume claims in facts the candidate confirms; includes an upstream commit link and notes that resume and job-description text goes to the user's model provider. Open.
 - Discover more: [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code), [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills).
+- [ai-agency-os-starter](https://github.com/CalebAnderson-Coder/ai-agency-os-starter): Claude Code skills for freelancers and small agencies with several clients: per-client folders and CLAUDE.md, a scope-guard that checks requests against SCOPE.md and drafts priced change orders without sending them, and a quick-quote pricing skill. Open.
 
 ## Playbooks
 
