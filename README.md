@@ -233,6 +233,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [Reve](https://reve.com) — strong prompt adherence, typography, and aesthetics. 🔌
 - [Krea](https://krea.ai) — real-time canvas and a hub for Flux/Imagen/Ideogram/Nano Banana. 🔌
 - [UpRes](https://upres.ai) — AI image & video upscaling (2x–8x) across 14 specialist models with REST API, CLI, and MCP server; free web tier gives 5 watermarked image upscales/month. 🔌 🧩 🆓
+- [Rao Edits](https://raoedits.top) — browser-based text-to-image and reference-image editor for social visuals, product mockups, and creative workflows. 🆓
 
 ## MCP Servers
 
