@@ -235,6 +235,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [UpRes](https://upres.ai) — AI image & video upscaling (2x–8x) across 14 specialist models with REST API, CLI, and MCP server; free web tier gives 5 watermarked image upscales/month. 🔌 🧩 🆓
 - [Rao Edits](https://raoedits.top) — browser-based text-to-image and reference-image editor for social visuals, product mockups, and creative workflows. 🆓
 - [APPLORE](https://applore.app/ai-app-icon-generator) — AI app icon generator that uses a real App Store icon as a style reference; app icon size export is free. 🆓
+- [Artgen](https://artgen.net/en/tools/image-to-pixel-art) — browser photo→pixel art, ASCII, risograph and related **fixed effects** (not prompt image gen); six effects free with sign-in and no credits — differs from Midjourney/FLUX/Ideogram which generate from text. 🆓
 
 ## MCP Servers
 
