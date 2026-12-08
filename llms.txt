@@ -279,6 +279,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Drevon](https://www.drevon.dev): Mac app that runs Claude Code or Codex agents in a browser with your existing logins (LinkedIn, Sales Navigator, Reddit) to research prospects and accounts, with MCP connectors for CRM, enrichment and outreach tools such as HubSpot, Clay and Smartlead; results saved as CSV, JSON or Markdown. Free.
 - [RadarMakers](https://radarmakers.com): free launchpad where indie products get upvotes, comments and ratings on idea, execution, design and value. Free.
 - [ThreadFox](https://threadfox.vip): Reddit outreach run by Claude or Codex in your own Chrome; reads each subreddit's rules, drafts posts and replies you approve, posts once and rechecks each post. Free tier.
+- [BacklinkGenie](https://backlinkgenie.com): link-building outreach agent that finds blog posts and roundups where your product fits, writes one pitch per post for you to approve, and sends it from a separate managed mailbox; hosted MCP server with OAuth. Free prospect report, paid from $99/mo. MCP.
 
 
 
