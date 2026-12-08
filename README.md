@@ -236,6 +236,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [Rao Edits](https://raoedits.top) — browser-based text-to-image and reference-image editor for social visuals, product mockups, and creative workflows. 🆓
 - [APPLORE](https://applore.app/ai-app-icon-generator) — AI app icon generator that uses a real App Store icon as a style reference; app icon size export is free. 🆓
 - [Artgen](https://artgen.net/en/tools/image-to-pixel-art) — browser photo→pixel art, ASCII, risograph and related **fixed effects** (not prompt image gen); six effects free with sign-in and no credits — differs from Midjourney/FLUX/Ideogram which generate from text. 🆓
+- [MakeImg](https://makeimg.ai) — AI photo generator: text-to-image and reference-photo edits across 11 models, with free daily credits. 🆓
 
 ## MCP Servers
 

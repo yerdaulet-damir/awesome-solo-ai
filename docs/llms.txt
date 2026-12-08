@@ -150,6 +150,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Rao Edits](https://raoedits.top): browser-based AI image generation and reference-image editing. Free.
 - [APPLORE](https://applore.app/ai-app-icon-generator): AI app icon generator that uses a real App Store icon as a style reference; free icon size export. Free.
 - [Artgen](https://artgen.net/en/tools/image-to-pixel-art): browser photo→pixel/ASCII/risograph fixed effects; six free with sign-in (no credits); not a text-to-image generator. Free.
+- [MakeImg](https://makeimg.ai): AI photo generator, text-to-image and reference-photo edits across 11 models, free daily credits. Free tier.
 
 ## MCP Servers
 - [Agent QA](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/mcp/agent-qa.md): natural-language web/mobile tests with persistent test memory and self-healing flows. MCP, Free.
