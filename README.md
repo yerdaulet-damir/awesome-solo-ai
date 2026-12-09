@@ -324,6 +324,7 @@ An **agent skill** is a folder with a `SKILL.md` file (markdown + optional scrip
 - [workkit](https://github.com/ITW-Creative-Works/workkit) - Claude Code plugin that runs GitHub Issues as a delivery pipeline: skills to triage, spec, build, review and ship each issue, checked by guard hooks and a scout, worker and verifier agent crew. 🆓
 - [Context7](skills/context7.md) — injects up-to-date library docs so the agent stops hallucinating stale APIs. 🧩 🔓
 - [Vibe security checklist](tools/vibe-security-checklist.md) — MIT security rules, config templates and a local bundle scanner for AI-built web apps. Its hosted scanner is separate; it receives the target URL, sends page-use telemetry to its operator and offers paid remediation. 🔓
+- [Ironheights](https://github.com/Frank-Masciopinto/ironheights) — Apache-2.0 pre-install scanner for agent skills (`SKILL.md` folders) and MCP tool manifests: fixed rules flag piped remote installs, credential files sent to outside hosts, instruction overrides and hide-from-user lines, with a verdict and exit code (`npx ironheights scan <skill-folder>`); also runs as an MCP server (`ironheights mcp`). Early (pre-1.0) and noisy on large, asset-heavy skills; a clean result is not proof of safety. 🧩 🔓
 
 ### Official Anthropic skills
 - [Anthropic Skills](https://github.com/anthropics/skills) — `pdf`, `docx`, `xlsx`, `pptx`, `mcp-builder`, `security-review`, and more. 🔓
