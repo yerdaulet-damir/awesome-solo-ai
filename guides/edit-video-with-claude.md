@@ -21,6 +21,25 @@ It will run something like:
 ffmpeg -i input.mp4 -vf "crop=ih*9/16:ih,subtitles=captions.srt" -c:a copy short.mp4
 ```
 
+## Check B-roll before adding narration
+
+The crop command above keeps the original audio. A generated clip can have a soundtrack even if the prompt says nothing about sound. For example, all four MP4s in [Kunavo's published Seedance comparison](https://kunavo.com/guides/seedance-2-mini-vs-fast-vs-2-vs-2-5) contained AAC audio.
+
+Use a local clip you can edit. This check needs FFmpeg and ffprobe, with no API key or new render. Ask Claude Code to show the tracks and wait for your decision, or run the following command yourself.
+
+```bash
+ffprobe -v error -show_entries stream=index,codec_type,codec_name -of csv=p=0 input.mp4
+```
+
+A line like `1,aac,audio` means an audio track exists. Listen before deciding whether to keep it. For picture-only B-roll, copy the first video stream to a new file and check again.
+
+```bash
+ffmpeg -n -hide_banner -loglevel error -i input.mp4 -map 0:v:0 -c copy -an b-roll-muted.mp4
+ffprobe -v error -show_entries stream=index,codec_type,codec_name -of csv=p=0 b-roll-muted.mp4
+```
+
+Expect one video row and no audio rows. The original stays intact. If the output already exists, `-n` stops the copy. Choose a new filename before checking the result.
+
 ## Quick start: script → voiced avatar clip
 
 1. Add the [HeyGen MCP](../README.md#mcp-servers) and [ElevenLabs MCP](../README.md#mcp-servers) servers to Claude Code.
