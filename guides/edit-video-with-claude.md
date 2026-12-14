@@ -23,7 +23,7 @@ ffmpeg -i input.mp4 -vf "crop=ih*9/16:ih,subtitles=captions.srt" -c:a copy short
 
 ## Check B-roll before adding narration
 
-The crop command above keeps the original audio. A generated clip can have a soundtrack even if the prompt says nothing about sound. For example, all four MP4s in [Kunavo's published Seedance comparison](https://kunavo.com/guides/seedance-2-mini-vs-fast-vs-2-vs-2-5) contained AAC audio.
+The crop command above keeps the original audio. A generated clip can have a soundtrack even if the prompt says nothing about sound. Clips from current video models such as Seedance often include an AAC audio track.
 
 Use a local clip you can edit. This check needs FFmpeg and ffprobe, with no API key or new render. Ask Claude Code to show the tracks and wait for your decision, or run the following command yourself.
 

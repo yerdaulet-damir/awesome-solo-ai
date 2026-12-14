@@ -154,6 +154,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [APPLORE](https://applore.app/ai-app-icon-generator): AI app icon generator that uses a real App Store icon as a style reference; free icon size export. Free.
 - [Artgen](https://artgen.net/en/tools/image-to-pixel-art): browser photo→pixel/ASCII/risograph fixed effects; six free with sign-in (no credits); not a text-to-image generator. Free.
 - [MakeImg](https://makeimg.ai): AI photo generator, text-to-image and reference-photo edits across 11 models, free daily credits. Free tier.
+- [ResizeImage.dev](https://resizeimage.dev/): resize images by exact pixels, percentage or social media presets in the browser, with crop and live preview; no uploads. Free.
 
 ## MCP Servers
 - [Agent QA](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/mcp/agent-qa.md): natural-language web/mobile tests with persistent test memory and self-healing flows. MCP, Free.
@@ -200,6 +201,8 @@ This index links to source pages. Read the relevant page and current upstream do
 - [No Stairs Please MCP](https://nostairsplease.com/mcp): hosted remote MCP to search live-music venues across the US and British Columbia, plan tour routes and check venue access details; free search. MCP, Free tier.
 - [MEDIAPRONET MCP](https://mediapronet.com/mcp): hosted read-only remote MCP at https://mediapronet.com/api/mcp (Streamable HTTP, no API key, no account) to search the MEDIAPRONET launch directory of newly shipped startups, SaaS tools and online products, read full listing profiles, find alternatives to a product and see what is trending. Paid (Verified) listings come first in search results. MCP, Free.
 - [Buddy MCP](https://buddy.works/docs/ai-agents/mcp): remote MCP at https://mcp.buddy.works/mcp (OAuth or a personal access token; EU and Asia endpoints too), 90+ tools to run pipelines, start sandboxes, publish packages, route domains and read build logs in the Buddy.Works cloud; 14-day trial with $5 usage credit (card required), then from $99/mo plus usage. MCP, API.
+- [AllRatesToday](https://allratestoday.com/mcp/): exchange rates for 160+ currencies plus the official rate tables of central banks and tax authorities (ECB, HMRC, US Treasury and others), for invoicing, VAT and bookkeeping across currencies; remote MCP at `https://allratestoday.com/api/mcp` or a local stdio package, plus a REST API; free tier with an API key, paid plans from €4.99/mo. API, MCP, Free.
+- [LLCformation.cc](https://llcformation.cc/open-dataset): free remote MCP at https://llcformation.cc/api/mcp with primary-source 2027 US LLC filing fees and annual-report costs across all 50 states; no API key. MCP, Free.
 - MCP registries: [Official Registry](https://github.com/modelcontextprotocol/registry), [Smithery](https://smithery.ai), [mcp.so](https://mcp.so), [PulseMCP](https://www.pulsemcp.com), [Glama](https://glama.ai/mcp/servers), [Agents Index](https://agentsindex.org) (probes every remote endpoint daily: status, sign-in, tools).
 
 ## AI Coding Agents
