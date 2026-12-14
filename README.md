@@ -231,6 +231,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [OpenAI GPT Image](https://platform.openai.com) — general-purpose default image gen/edit (GPT Image 2). 🔌
 - [Ideogram](https://ideogram.ai) — typography/text-in-image specialist. 🔌 🧩
 - [Recraft](https://recraft.ai) — vector/SVG and brand-asset specialist. 🔌 🧩
+- [ResizeImage.dev](https://resizeimage.dev/) — Resize images by exact pixels, percentage or social media presets directly in your browser, with crop and live zoom preview, and no file uploads.
 - [Reve](https://reve.com) — strong prompt adherence, typography, and aesthetics. 🔌
 - [Krea](https://krea.ai) — real-time canvas and a hub for Flux/Imagen/Ideogram/Nano Banana. 🔌
 - [UpRes](https://upres.ai) — AI image & video upscaling (2x–8x) across 14 specialist models with REST API, CLI, and MCP server; free web tier gives 5 watermarked image upscales/month. 🔌 🧩 🆓
