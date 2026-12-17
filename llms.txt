@@ -289,8 +289,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [ThreadFox](https://threadfox.vip): Reddit outreach run by Claude or Codex in your own Chrome; reads each subreddit's rules, drafts posts and replies you approve, posts once and rechecks each post. Free tier.
 - [BacklinkGenie](https://backlinkgenie.com): link-building outreach agent that finds blog posts and roundups where your product fits, writes one pitch per post for you to approve, and sends it from a separate managed mailbox; hosted MCP server with OAuth. Free prospect report, paid from $99/mo. MCP.
 - [CoverNice](https://covernice.com): AI book cover generator for KDP paperbacks — five editable cover directions in 30 seconds, then spine width, bleed and safe-area math for your trim size and page count, exported as a 300 dpi print-ready wrap PDF. Free, no signup.
-
-
+- [AI Stack Cost Calculator](https://whoawant.com/en/tools/ai-stack-cost/): free calculator for a solopreneur AI stack's total monthly cost, with per-tool fit notes. Maintained by WhoaWant (self-submission).
 
 ## Marketing, SEO & Social from Claude
 - [Marketing from Claude Code](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/marketing-from-claude.md): trending marketing, SEO, and social skills plus MCP servers a solo builder runs from Claude Code (marketingskills by Corey Haines, ai-marketing-skills by Eric Siu, seo-skills by SE Ranking, Firecrawl, DataForSEO), plus copywriting and positioning skills (boring-marketing-skills, ai-copywriter, redpen, wondelai, founder-skill) and solopreneur skills (opc-skills, goose-skills, aso-skills, app-store-screenshots). Open.
