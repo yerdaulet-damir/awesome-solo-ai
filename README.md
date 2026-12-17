@@ -192,6 +192,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [Captions](https://captions.ai) — AI creator studio: avatars, editing, and dubbing for shorts. 🔌
 - [Argil](https://argil.ai) — clone yourself into an AI influencer for faceless content at scale. 🔌
 - [makeaicreator](https://makeaicreator.com) — design a consistent AI influencer from a plain-language persona; face-locked photos, voiceover videos, and product-placement clips. 🔌
+- [SpokesX](https://www.spokesx.com) — brand-scoped AI spokesperson & short-form marketing workspace: reusable AIGC actors with consistent face/voice, dual script + prompt modes (Seedance 1.5 Pro, Veo 3.1, Nano Banana 2), pre-generation credit quotes, human pre-publish review, and local MP4 export; paid plans from $49/mo (no free video tier; 5 free no-signup planning/QA tools at [spokesx.com/tools](https://www.spokesx.com/tools)).
 - [Tavus](https://tavus.io) — real-time conversational video avatars (digital twins) via API. 🔌
 - [D-ID](https://d-id.com) — talking-head video and real-time interactive agents from a photo. 🔌
 
