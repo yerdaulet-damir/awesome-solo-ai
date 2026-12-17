@@ -118,6 +118,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Captions](https://captions.ai): avatars, editing, dubbing for shorts. API.
 - [Argil](https://argil.ai): clone yourself into an AI influencer. API.
 - [makeaicreator](https://makeaicreator.com): consistent AI influencer from a persona; photos, voiceover video, product placement. Paid.
+- [SpokesX](https://www.spokesx.com): brand-scoped AI spokesperson and short-form marketing workspace with reusable AIGC actors, dual script + prompt video/image modes, pre-generation credit quotes, human pre-publish review, and local MP4 export; paid plans from $49/mo (no free video tier; 5 free no-signup planning/QA tools at https://www.spokesx.com/tools). Paid.
 - [Tavus](https://tavus.io): real-time conversational video avatars. API.
 - [D-ID](https://d-id.com): talking-head video from a photo. API.
 
