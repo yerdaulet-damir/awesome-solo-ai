@@ -21,6 +21,20 @@ It will run something like:
 ffmpeg -i input.mp4 -vf "crop=ih*9/16:ih,subtitles=captions.srt" -c:a copy short.mp4
 ```
 
+## Keep the whole product screen in a vertical short
+
+A center crop can hide the sidebar or the button that completes a demo. If both edges matter, fit the entire screen inside a vertical frame and use the empty space for captions later.
+
+Start with a short, square-pixel MP4 loop you own. If you only have a screenshot, redact customer data first. One option is [Skillry ImageMotion](https://skillry.dev/imagemotion). In a browser with WebGL2 and WebCodecs, choose a free effect, drop in the screenshot and export a landscape MP4 as `loop.mp4`. The browser renders locally. Some effects require Pro. You can skip this step with an existing loop.
+
+Ask Claude Code to run this in the clip folder, or run it yourself with FFmpeg built with libx264:
+
+```bash
+ffmpeg -n -stream_loop -1 -i loop.mp4 -t 5 -vf "scale=1080:1920:force_original_aspect_ratio=decrease:force_divisible_by=2,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1" -an -c:v libx264 -pix_fmt yuv420p short-ui.mp4
+```
+
+Check the five-second silent clip at phone size. Both edges should be visible. If the text is too small, capture just the relevant panel and repeat with a new output name. The command refuses to overwrite an existing file. For a screen recording that jumps when repeated, omit `-stream_loop -1` and use a take at least five seconds long.
+
 ## Check B-roll before adding narration
 
 The crop command above keeps the original audio. A generated clip can have a soundtrack even if the prompt says nothing about sound. Clips from current video models such as Seedance often include an AAC audio track.
