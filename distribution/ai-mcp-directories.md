@@ -16,6 +16,7 @@ Neither listing establishes how much relevant traffic your product will receive.
 - [Official MCP Registry publishing guide](https://modelcontextprotocol.io/registry/quickstart): publish metadata with `mcp-publisher` and verify your namespace. Package servers and remote-only servers have different setup steps; follow the section for your transport. The registry stores metadata rather than hosting your server.
 - [Smithery publishing guide](https://smithery.ai/docs/build/publish): publish a public HTTPS server through [smithery.ai/new](https://smithery.ai/new), or distribute a local server as an MCPB bundle. The guide explains Streamable HTTP, OAuth, scanning and the metadata fallback when a scan cannot complete.
 - [Glama MCP directory](https://glama.ai/mcp/servers): use Add Server in the directory and follow the requirements for your server type. Keep authentication and installation details available in your own repository or docs so readers can assess the listing.
+- [WebMCPly MCP Directory](https://webmcply.com/mcp-directory): searchable directory of MCP servers organized by category, capability, or task with setup details.
 
 Prepare the server name, a working setup guide, transport, authentication method, repository or package URL, and any usage costs. Check each registry's schema; they do not all ask for identical metadata.
 
