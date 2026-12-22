@@ -154,6 +154,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [APPLORE](https://applore.app/ai-app-icon-generator): AI app icon generator that uses a real App Store icon as a style reference; free icon size export. Free.
 - [Artgen](https://artgen.net/en/tools/image-to-pixel-art): browser photo→pixel/ASCII/risograph fixed effects; six free with sign-in (no credits); not a text-to-image generator. Free.
 - [MakeImg](https://makeimg.ai): AI photo generator, text-to-image and reference-photo edits across 11 models, free daily credits. Free tier.
+- [PixGT Skills](https://github.com/pixgt-ai/pixgt-skills): MIT-licensed Agent Skill and zero-dependency Python 3 CLI for e-commerce product image suites, commercial photography, and showcase videos across 14 marketplaces via the PixGT Open API (requires a PixGT API key; web studio offers free daily credits). Open.
 - [ResizeImage.dev](https://resizeimage.dev/): resize images by exact pixels, percentage or social media presets in the browser, with crop and live preview; no uploads. Free.
 
 ## MCP Servers

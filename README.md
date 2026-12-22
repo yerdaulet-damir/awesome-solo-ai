@@ -239,6 +239,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [APPLORE](https://applore.app/ai-app-icon-generator) — AI app icon generator that uses a real App Store icon as a style reference; app icon size export is free. 🆓
 - [Artgen](https://artgen.net/en/tools/image-to-pixel-art) — browser photo→pixel art, ASCII, risograph and related **fixed effects** (not prompt image gen); six effects free with sign-in and no credits — differs from Midjourney/FLUX/Ideogram which generate from text. 🆓
 - [MakeImg](https://makeimg.ai) — AI photo generator: text-to-image and reference-photo edits across 11 models, with free daily credits. 🆓
+- [PixGT Skills](https://github.com/pixgt-ai/pixgt-skills) — MIT-licensed Agent Skill and zero-dependency Python 3 CLI for e-commerce product image suites, commercial photos, and showcase videos across 14 marketplaces via the PixGT Open API (requires a PixGT API key; web studio has free daily credits). 🔌 🔓
 
 ## MCP Servers
 
