@@ -15,6 +15,7 @@ Got stuck on a step? A correction or an example you ran is a useful first contri
 
 - [Edit video with Claude Code](edit-video-with-claude.md)
 - [AI video editing repositories](ai-video-editing-repos.md)
+- [Choose an AI video model with your own product photo](choose-ai-video-model-product-photo.md)
 
 ## Automation and analytics
 
