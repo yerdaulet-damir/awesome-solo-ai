@@ -8,8 +8,9 @@ Submission routes checked on 16 October 2026. Check the linked page again before
 
 - [Toolify submission](https://www.toolify.ai/submit) has a paid listing form for AI tools. Review the current price and terms on that page before submitting. Its advertising and guest-post offers are separate products.
 - [aitools.fyi](https://aitools.fyi) lists AI tools by category. Its Submit link currently opens [Boost My Tool](https://boostmytool.com), a paid directory-submission service. Check which destinations the service includes before buying it.
+- [Stepthrough submission](https://ynteractive.com/content/ai-tools/submit) is a free form for AI tools: name, website, one-line description, category and contact, with no account or CAPTCHA. Free listings are reviewed by hand and appear in about 30 days with a followed link; an optional one-time $9 fast-track lists within 24 hours and is marked `rel="sponsored"`. The same page documents a submit API for agents.
 
-Neither listing establishes how much relevant traffic your product will receive. If budget is limited, start with the registry or curated list that matches your tool and measure visits before buying placements.
+None of these listings establishes how much relevant traffic your product will receive. If budget is limited, start with the registry or curated list that matches your tool and measure visits before buying placements.
 
 ## MCP registries
 
