@@ -413,6 +413,7 @@ The plumbing a solo builder needs to ship and run an AI product — picked for t
 - [Gemmein](https://gemmein.com/r/dir) — backend for web and mobile apps: sign-in, protected data, payments and AI tools, with security on by default. 🔌
 - [deed.page](https://deed.page) — static hosting built for agents: one curl request or MCP call publishes HTML or a folder to a permanent public URL, no signup; agent skill at [f-o-x11/deed-page-skill](https://github.com/f-o-x11/deed-page-skill). 🔌 🧩 🆓
 - [FileShare Pro](https://file-share-pro.com) — host AI-made HTML pages for client or team review: the remote MCP at `https://fileproapp.com/mcp` (OAuth) publishes a file, replaces it at the same link, and reads back comments guests leave on the page without an account. Free plan: 50 files, 1 GB, badge on shared pages. 🔌 🧩 🆓
+- [BrewPage](https://brewpage.app) — publish an HTML page with one HTTP request or MCP call, no signup, and let it save what visitors enter: form answers, votes, uploads. Your agent reads the answers back over the hosted MCP at `https://brewpage.app/mcp`. Pages expire; you choose how long they stay, up to a limit. 🔌 🧩 🆓
 
 ## Customer Support
 
