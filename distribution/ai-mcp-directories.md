@@ -8,8 +8,9 @@ Submission routes checked on 16 October 2026. Check the linked page again before
 
 - [Toolify submission](https://www.toolify.ai/submit) has a paid listing form for AI tools. Review the current price and terms on that page before submitting. Its advertising and guest-post offers are separate products.
 - [aitools.fyi](https://aitools.fyi) lists AI tools by category. Its Submit link currently opens [Boost My Tool](https://boostmytool.com), a paid directory-submission service. Check which destinations the service includes before buying it.
+- [Tool Index](https://toolindex.net/submit) lists AI tools, SaaS and developer software. A free listing needs a link back to Tool Index and waits about eight weeks; paid listings start at $19.99 one-time. Check the current terms on that page.
 
-Neither listing establishes how much relevant traffic your product will receive. If budget is limited, start with the registry or curated list that matches your tool and measure visits before buying placements.
+No listing here establishes how much relevant traffic your product will receive. If budget is limited, start with the registry or curated list that matches your tool and measure visits before buying placements.
 
 ## MCP registries
 
