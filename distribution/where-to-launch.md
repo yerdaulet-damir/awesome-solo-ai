@@ -11,6 +11,7 @@ These are the launch boards, directories, and communities that actually send tra
 - [Uneed](https://www.uneed.best), a curated maker launch board with a rolling leaderboard, free queue plus paid tiers, DR ~62, dofollow is often reserved for paid placement.
 - [DevHunt](https://devhunt.org), a community board specifically for developer tools, free, dofollow, a good fit for open source dev tooling and CLIs.
 - [MicroLaunch](https://microlaunch.net), a launch board for indie and micro startups, free with a paid pro tier, dofollow, smaller but active audience.
+- [RankInPublic](https://rankinpublic.xyz), a startup and SaaS launch leaderboard (DR 55), free instant listing with free dofollow upgrade via homepage badge or social post, and a keyless Agent API (`POST https://rankinpublic.xyz/api/agent/submit`, `/llms.txt`) so AI agents can submit directly without login.
 - [Startup Fame](https://startupfa.me), a startup and side project directory, free if you embed their badge or paid from $19 a month, dofollow from a DR ~80 domain.
 - [Tiny Launch](https://www.tinylaunch.com), a daily launch board, free plus paid premium, dofollow granted when you embed a dofollow badge on your site, top three daily get extra placement.
 - [AlternativeTo](https://alternativeto.net), a large crowd sourced app directory, free to add an app, links are nofollow but the DR ~89 pages rank well for alternative to X searches.
