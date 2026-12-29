@@ -23,12 +23,12 @@ These are the launch boards, directories, and communities that actually send tra
 
 1. Ship a working demo or public repo with a clear README, most boards reject dead links and signup walls.
 2. Prepare one tagline, a 60 word description, a square logo, and two or three screenshots or a short video.
-3. Join the free queues first, Uneed and FinderLaunch, they can take months.
+3. Join the free queues first, starting with Uneed, they can take months.
 4. Cluster the launch day boards, Product Hunt, Fazier, Uneed, Peerlist, into a 24 to 48 hour window.
 5. Post Show HN and an Indie Hackers thread on the same day and reply to every comment.
 6. Add the evergreen listings, SaaSHub, AlternativeTo, DevHunt, any time after, they are not time sensitive.
 7. Embed any required badge before submitting to Startup Fame or Tiny Launch so the dofollow link activates.
-8. When a board says you're live, open the listing signed out and check its HTML for a link to your domain, the link's `rel`, and `noindex` in the robots meta tag or `X-Robots-Tag` header. In [a check of 49 directory pages](https://robodebut.com/first-backlinks) on 19 December 2026, 27 had an ordinary link on a page without `noindex`.
+8. When a board says you're live, open the listing signed out and check its HTML for a link to your domain, the link's `rel`, and `noindex` in the robots meta tag or `X-Robots-Tag` header.
 
 ## FAQ
 
@@ -36,7 +36,7 @@ These are the launch boards, directories, and communities that actually send tra
 Start with Show HN and DevHunt, both accept working code and open source repos and put you in front of developers. Add GitHub topics and a strong README, then post to relevant subreddits like r/opensource and r/SideProject. Product Hunt works too if the project has a usable hosted demo, not just a repo.
 
 **Which directories give dofollow backlinks?**
-Fazier, MicroLaunch, FinderLaunch, and Startup Fame give dofollow links, Fazier at DR ~86 is the strongest one you can get without paying, in return for a link back. DevHunt sells its permanent one with the $49 launch. Tiny Launch and Startup Fame require you to embed their badge for the dofollow link to count. Product Hunt, Peerlist, SaaSHub, AlternativeTo, and Hacker News are nofollow, you do them for traffic and reach, not link juice.
+Fazier, MicroLaunch, and Startup Fame give dofollow links, Fazier at DR ~86 is the strongest one you can get without paying, in return for a link back. DevHunt sells its permanent one with the $49 launch. Tiny Launch and Startup Fame require you to embed their badge for the dofollow link to count. Product Hunt, Peerlist, SaaSHub, AlternativeTo, and Hacker News are nofollow, you do them for traffic and reach, not link juice.
 
 **Is Product Hunt still worth it in 2026?**
 Yes for the referral traffic and the profile page, no if your only goal is a backlink since the links are nofollow. A coordinated launch still brings a same day spike in visitors and signups and gets you noticed by newsletters and other makers. Treat it as a traffic and awareness event, and get your real SEO value from the dofollow directories.

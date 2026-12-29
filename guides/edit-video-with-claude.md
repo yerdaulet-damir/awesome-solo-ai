@@ -92,14 +92,13 @@ Run `ffprobe -v error -show_entries format=duration -of csv=p=0 clip.mp4` and in
 
 If the source contains styled captions or embedded subtitle streams, export a plain SRT before using this small script. For variable-frame-rate footage, check that the exported cut lands on the frames you intended. Use the new SRT next to `clip.mp4` or in the burn-in step above.
 
-For a desktop workflow, [VideoStudio in Orkas](https://orkas.ai/agents/video-studio/?source=gh_soloai) supports trimming supplied footage and creating timed subtitles. The desktop workspace runs on macOS and Windows. Model use and optional services may incur charges. The boundary checks above work as a handoff to an editor.
+Tested on 15 December 2026 with FFmpeg and ffprobe 8.0.1 and Python 3.9.6 on macOS. The fixture verifies the FFmpeg and Python commands. Editor and agent behavior remains a separate check.
 
-Tested on 15 December 2026 with FFmpeg and ffprobe 8.0.1 and Python 3.9.6 on macOS. The fixture verifies the FFmpeg and Python commands. Editor and agent behavior remains a separate check. This example was contributed on behalf of Orkas.
 ## Keep the whole product screen in a vertical short
 
 A center crop can hide the sidebar or the button that completes a demo. If both edges matter, fit the entire screen inside a vertical frame and use the empty space for captions later.
 
-Start with a short, square-pixel MP4 loop you own. If you only have a screenshot, redact customer data first. One option is [Skillry ImageMotion](https://skillry.dev/imagemotion). In a browser with WebGL2 and WebCodecs, choose a free effect, drop in the screenshot and export a landscape MP4 as `loop.mp4`. The browser renders locally. Some effects require Pro. You can skip this step with an existing loop.
+Start with a short, square-pixel MP4 loop you own. If you only have a screenshot, redact customer data first. Then turn it into a short MP4 with any tool you already use and save it as `loop.mp4`.
 
 Ask Claude Code to run this in the clip folder, or run it yourself with FFmpeg built with libx264:
 
