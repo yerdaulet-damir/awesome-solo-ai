@@ -10,6 +10,7 @@ A few servers that keep showing up in solo builder stacks, covering docs, search
 - [Resend MCP](https://github.com/resend/mcp-send-email) by [Resend](https://github.com/resend), send transactional email and manage contacts, broadcasts, and domains from the agent. email, comms.
 - [Sentry MCP](https://github.com/getsentry/sentry-mcp) by [Sentry](https://github.com/getsentry), hands the agent your production errors, stack traces, and issues so it debugs from real data. observability, debugging.
 - [Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare) by [Cloudflare](https://github.com/cloudflare), a bundle of servers for Workers, DNS, and observability so you can deploy and inspect edge apps. deploy, infra.
+- [Appcanto MCP](https://github.com/Younkyum/appcanto-mcp) by [Appcanto](https://appcanto.com/en), remote Streamable HTTP MCP server at `https://api.appcanto.com/mcp` exposing 21 tools (12 read-only Finance + 9 Admin, Personal Bearer token `act_...`) to query App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue, payouts, subscriptions, chart ranks, ASO keywords, and reviews. analytics, finance, free tier.
 
 ## FAQ
 
