@@ -21,6 +21,81 @@ It will run something like:
 ffmpeg -i input.mp4 -vf "crop=ih*9/16:ih,subtitles=captions.srt" -c:a copy short.mp4
 ```
 
+## Check caption timing after a cut
+
+A sidecar SRT often uses the original recording's clock. For a clip cut from 00:04 to 00:16, ask Claude Code to export a 12-second clip and rebase the SRT to the clip's clock. Give it two acceptance checks. A cue crossing the start should begin at zero, and a cue crossing the end should stop at 12 seconds.
+
+Try this with a synthetic clip first. It uses [FFmpeg and ffprobe](https://ffmpeg.org/documentation.html) and Python 3 in an empty folder. The fixture requires no API key or account. On a real clip, use your editor's audio settings and check the first and last words against the audio.
+
+```bash
+ffmpeg -n -v error -f lavfi -i 'testsrc2=size=160x90:rate=10' \
+  -t 20 -c:v libx264 input.mp4
+cat > captions.srt <<'SRT'
+1
+00:00:02,000 --> 00:00:05,000
+At the opening boundary
+
+2
+00:00:06,200 --> 00:00:10,500
+Inside the clip
+
+3
+00:00:14,500 --> 00:00:18,000
+At the closing boundary
+
+4
+00:00:18,000 --> 00:00:19,000
+Outside the clip
+SRT
+ffmpeg -n -v error -ss 4 -i input.mp4 -t 12 -an -c:v libx264 clip.mp4
+```
+
+Save the following as `rebase-captions.py` and run `python3 rebase-captions.py`. Use integer milliseconds. Intersect each cue with the source interval, then subtract the clip start.
+
+```python
+from pathlib import Path
+import re
+
+clip_start, clip_end = 4_000, 16_000
+
+def parse_time(value):
+    hours, minutes, seconds, milliseconds = map(int, re.split(r"[:,]", value))
+    return (((hours * 60 + minutes) * 60 + seconds) * 1_000 + milliseconds)
+
+def format_time(value):
+    seconds, milliseconds = divmod(value, 1_000)
+    minutes, seconds = divmod(seconds, 60)
+    hours, minutes = divmod(minutes, 60)
+    return f"{hours:02}:{minutes:02}:{seconds:02},{milliseconds:03}"
+
+source = Path("captions.srt").read_text(encoding="utf-8-sig").strip()
+rebased = []
+for block in re.split(r"\n[ \t]*\n", source):
+    _, timing, *caption = block.splitlines()
+    start, end = map(parse_time, timing.split(" --> "))
+    start, end = max(start, clip_start), min(end, clip_end)
+    if start < end:
+        times = f"{format_time(start - clip_start)} --> {format_time(end - clip_start)}"
+        rebased.append("\n".join([str(len(rebased) + 1), times, *caption]))
+
+with Path("clip.srt").open("x", encoding="utf-8") as output:
+    output.write("\n\n".join(rebased) + "\n")
+```
+
+Run `ffprobe -v error -show_entries format=duration -of csv=p=0 clip.mp4` and inspect `clip.srt`. The fixture produced a 12.000000-second clip and three cue intervals.
+
+```text
+00:00:00,000 --> 00:00:01,000
+00:00:02,200 --> 00:00:06,500
+00:00:10,500 --> 00:00:12,000
+```
+
+If the source contains styled captions or embedded subtitle streams, export a plain SRT before using this small script. For variable-frame-rate footage, check that the exported cut lands on the frames you intended. Use the new SRT next to `clip.mp4` or in the burn-in step above.
+
+For a desktop workflow, [VideoStudio in Orkas](https://orkas.ai/agents/video-studio/?source=gh_soloai) supports trimming supplied footage and creating timed subtitles. The desktop workspace runs on macOS and Windows. Model use and optional services may incur charges. The boundary checks above work as a handoff to an editor.
+
+Tested on 15 December 2026 with FFmpeg and ffprobe 8.0.1 and Python 3.9.6 on macOS. The fixture verifies the FFmpeg and Python commands. Editor and agent behavior remains a separate check. This example was contributed on behalf of Orkas.
+
 ## Check B-roll before adding narration
 
 The crop command above keeps the original audio. A generated clip can have a soundtrack even if the prompt says nothing about sound. Clips from current video models such as Seedance often include an AAC audio track.
