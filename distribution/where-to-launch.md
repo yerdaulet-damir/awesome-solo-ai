@@ -28,6 +28,7 @@ These are the launch boards, directories, and communities that actually send tra
 5. Post Show HN and an Indie Hackers thread on the same day and reply to every comment.
 6. Add the evergreen listings, SaaSHub, AlternativeTo, DevHunt, any time after, they are not time sensitive.
 7. Embed any required badge before submitting to Startup Fame or Tiny Launch so the dofollow link activates.
+8. When a board says you're live, open the listing signed out and check its HTML for a link to your domain, the link's `rel`, and `noindex` in the robots meta tag or `X-Robots-Tag` header. In [a check of 49 directory pages](https://robodebut.com/first-backlinks) on 19 December 2026, 27 had an ordinary link on a page without `noindex`.
 
 ## FAQ
 
