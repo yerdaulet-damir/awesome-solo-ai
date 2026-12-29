@@ -75,6 +75,7 @@ Follow a guide for one task, then report a missing step or add an example you ha
 - [AI video editing and faceless video repos (MCP servers, pipelines, frameworks)](guides/ai-video-editing-repos.md)
 - [How to build automations without code](guides/automations-without-code.md)
 - [How to eliminate AI-slop code and write production-grade code](guides/kill-ai-slop-code.md)
+- [Running Claude Code and Codex on the Same Team](https://alook.ai/blog/claude-code-and-codex-same-team) - Practical workflow guide for coordinating Claude Code and OpenAI Codex together without relaying terminal logs across chat apps.
 - [Beautiful websites without AI slop: frontend libraries, design references and agent skills](guides/cinematic-frontend-not-slop.md)
 
 ## Skills
