@@ -75,6 +75,7 @@ Follow a guide for one task, then report a missing step or add an example you ha
 - [AI video editing and faceless video repos (MCP servers, pipelines, frameworks)](guides/ai-video-editing-repos.md)
 - [How to build automations without code](guides/automations-without-code.md)
 - [How to eliminate AI-slop code and write production-grade code](guides/kill-ai-slop-code.md)
+- [Running Claude Code and Codex on the Same Team](https://alook.ai/blog/claude-code-and-codex-same-team) — handoff fields, the official Codex plugin commands, and separate checkouts for parallel edits. Written by Alook, which sells a shared workspace for agents.
 - [Beautiful websites without AI slop: frontend libraries, design references and agent skills](guides/cinematic-frontend-not-slop.md)
 
 ## Skills
@@ -160,7 +161,7 @@ One API key, many models. The backbone of any solo AI app — swap providers wit
 - [AI/ML API](https://aimlapi.com) — 400+ models across text, image, video, audio, and music in one key. 🔌 🆓
 - [Groq](https://groq.com), [Hyperbolic](https://hyperbolic.xyz), [Novita](https://novita.ai), [Featherless](https://featherless.ai) — additional low-cost open-model hosts worth a look. 🔌
 - [Eden AI](https://www.edenai.co) — GDPR-native EU aggregator across text, OCR, speech, translation. 🔌 🆓
-- [MartLLM](https://martllm.com) — one OpenAI- and Anthropic-compatible key for 600+ text, image, video, music and speech models; each request is billed what the third-party provider serving it charged, prepaid with no free tier. Data handling: requests go to third-party providers; new API keys do not save requests or answers (saving for 90 days is a per-key setting, off for new keys), but picture and video jobs keep a private copy of the prompt and input files for 90 days ([privacy policy](https://martllm.com/privacy)). Its MCP server can start billable generations. 🔌 🧩
+- [MartLLM](https://martllm.com) — one OpenAI- and Anthropic-compatible key for text, image, video, music, speech and 3D models; a request costs the price shown for it, prepaid with no free tier (adding credit has a payment processing fee). Data handling: requests go to third-party providers; new API keys do not save requests or answers (saving for 90 days is a per-key setting, off for new keys), but picture and video jobs keep a private copy of the prompt and input files for 90 days ([privacy policy](https://martllm.com/privacy)). Its MCP server can start billable generations. 🔌 🧩
 
 > ⚠️ Avoid: **PlayHT** (shut down Dec 2025), **DALL·E 2/3** (deprecated, API ends May 2026), **Helicone** (acquired, maintenance mode).
 
@@ -239,6 +240,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [APPLORE](https://applore.app/ai-app-icon-generator) — AI app icon generator that uses a real App Store icon as a style reference; app icon size export is free. 🆓
 - [Artgen](https://artgen.net/en/tools/image-to-pixel-art) — browser photo→pixel art, ASCII, risograph and related **fixed effects** (not prompt image gen); six effects free with sign-in and no credits — differs from Midjourney/FLUX/Ideogram which generate from text. 🆓
 - [MakeImg](https://makeimg.ai) — AI photo generator: text-to-image and reference-photo edits across 11 models, with free daily credits. 🆓
+- [PixGT Skills](https://github.com/pixgt-ai/pixgt-skills) — MIT-licensed Agent Skill and zero-dependency Python 3 CLI for e-commerce product image suites, commercial photos, and showcase videos across 14 marketplaces via the PixGT Open API (the CLI needs an API key from a paid Enterprise plan; `--estimate-only` shows the cost first; free daily credits work only in the web studio). 🔌 🔓
 
 ## MCP Servers
 
