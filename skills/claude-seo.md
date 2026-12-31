@@ -4,9 +4,9 @@
 
 ## What is the claude-seo skill?
 
-**claude-seo is a Claude Code skill that performs end-to-end SEO and GEO analysis** — technical audits, schema markup, E-E-A-T content review, backlinks, local SEO, and optimization for AI search engines (ChatGPT, Perplexity, Google AI Overviews). It bundles 25 sub-skills and 18 sub-agents and can export PDF/Excel reports.
+**claude-seo is a Claude Code skill that performs end-to-end SEO and GEO analysis** — technical audits, schema markup, E-E-A-T content review, backlinks, local SEO, and optimization for AI search engines (ChatGPT, Perplexity, Google AI Overviews). It bundles 29 sub-skills and 20 sub-agents and can export PDF/Excel reports.
 
-The most prominent build is [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) (~9,700 GitHub stars, released February 2026).
+The most prominent build is [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) (~35,000 GitHub stars as of December 2026, released February 2026).
 
 ## What it covers
 
@@ -47,4 +47,4 @@ Then invoke `/seo` or a sub-skill like `/seo-geo` on a URL.
 
 ---
 
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._

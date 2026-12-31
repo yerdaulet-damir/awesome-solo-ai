@@ -49,7 +49,7 @@ Open a focused PR such as `Fix guide: <step>`, `Add skill: <task>` or `Add playb
 
 Maintainers check whether the contribution works, fits the library, adds something distinct and respects sources. They may request changes, suggest an existing page to improve, or decline a redundant submission. Reviews focus on the work, not the popularity of its author. A merge publishes the contribution in this repository and preserves its GitHub authorship history.
 
-The repository uses [CC0](LICENSE). Submit only material you can publish under those terms. Link to third-party code or skills under their own licenses; do not copy them here unless their terms permit it and required notices are preserved.
+The repository uses the [MIT License](LICENSE). Submit only material you can publish under those terms. Link to third-party code or skills under their own licenses; do not copy them here unless their terms permit it and required notices are preserved.
 
 ## Support and sharing
 

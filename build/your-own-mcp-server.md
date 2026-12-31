@@ -60,4 +60,4 @@ Any API with a clear set of discrete operations maps naturally to MCP tools. RES
 - [playbooks/vibe-code-mvp-weekend.md](../playbooks/vibe-code-mvp-weekend.md) — weekend build context
 
 ---
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._

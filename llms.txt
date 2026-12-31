@@ -1,13 +1,16 @@
 # Awesome Solo AI
 
-> Practical AI guides, coding-agent skills, playbooks and tool references for solo builders making products and content.
+> An open knowledge base for AI agents: open-source tools, agent skills (SKILL.md), MCP servers, guides and playbooks for Claude Code, Codex, Gemini CLI, Cursor and other coding agents, grouped by task with setup, costs and limits.
 
 This index links to source pages. Read the relevant page and current upstream documentation before recommending a setup; listing here is not a guarantee that a service fits every task.
 
 ## Start with a task
 
 - [Guides](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/README.md): Task-based tutorials for frontend design, automation, media workflows and reviewing AI-generated code.
-- [Skills library](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/README.md): Coding-agent skill references grouped by task, with upstream sources and setup notes. Check supported agents before installing.
+- [Skills library](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/README.md): Agent skills (SKILL.md) for Claude Code, Codex, Gemini CLI and Cursor grouped by task (writing and editing, copywriting, SEO/GEO, animation, video, design, code quality, security, token cost), with a quick-pick table, upstream sources and setup notes. Check supported agents before installing. Web version: https://yerdaulet-damir.github.io/awesome-solo-ai/agent-skills/
+- [AI animation skills website](https://yerdaulet-damir.github.io/awesome-solo-ai/claude-animation-skills/): Claude Code and Codex animation skills — anidoodle, motion-skills, video-shotcraft and other code-drawn animation and Remotion skills compared by task.
+- [SEO and GEO skills website](https://yerdaulet-damir.github.io/awesome-solo-ai/seo-geo-skills/): Claude Code, Codex and Cursor SEO and AI-search (GEO/AEO) skills, citation trackers, llms.txt and schema tools.
+- [Marketing and copywriting skills website](https://yerdaulet-damir.github.io/awesome-solo-ai/marketing-skills/): marketing, copywriting, positioning and solopreneur skills for Claude Code, Codex and Cursor, plus MCP servers for live data.
 - [Playbooks](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/playbooks/README.md): Workflows for building products, repurposing content and launching, with linked tools and instructions.
 - [Free Solo AI Stack](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/free-solo-ai-stack.md): Free tiers and open-source options for a solo product. Check current limits in the linked upstream documentation.
 - [Frontend design website](https://yerdaulet-damir.github.io/awesome-solo-ai/frontend-design/): Read the frontend resource guide with section navigation or its linked Markdown source.
@@ -18,24 +21,36 @@ This index links to source pages. Read the relevant page and current upstream do
 - [AI coding quality](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/kill-ai-slop-code.md): Reviewing code produced by a coding agent, with a scoped build loop and verification steps.
 - [Edit video with Claude Code](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/edit-video-with-claude.md): Connecting video tools and explaining editing tasks to an agent.
 - [AI video editing repositories](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/ai-video-editing-repos.md): Repositories and integrations for AI video workflows, including costs and setup references.
+- [Choose an AI video model with your own product photo](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/choose-ai-video-model-product-photo.md): Comparing image-to-video models on one photo with fixed rules and the cost of a usable clip, with a dated test and its failures.
+- [Running Claude Code and Codex on the same team](https://alook.ai/blog/claude-code-and-codex-same-team): external guide by Alook (vendor) covering handoff fields, the official Codex plugin commands and separate checkouts for parallel edits.
 - [Automation without code](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/automations-without-code.md): Tools and patterns for automating recurring tasks without maintaining a custom integration for each step.
 - [Self-hosted analytics](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/self-hosted-analytics.md): Web, product and LLM analytics options, with deployment and agent integration references.
 - [Podcasts and learning](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/podcasts-and-learning.md): Podcast and learning resources for solo builders.
 - [Answer users' questions from your docs with a support chat](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/support-chat-from-docs.md): Giving a hosted support chat a few docs, testing a question they cover and one they don't, then turning the missed question into a docs update and a reply. Worked example with Deacon's free plan.
 
 ## Coding-agent skills and plugins
+- [DESIGN:OS CLI](https://github.com/jangtrinh/design-os): FREE, source-available (PolyForm Shield) design CLI for Claude Code, Codex and Antigravity (npm ease-design, tested on v0.7.2). ui init adds /ui:* commands and skills to the agent; ui gate checks generated HTML for layout, accessibility, taste and copy in one verdict. Free.
 - [mblode/agent-skills](https://github.com/mblode/agent-skills): Open-source collection of agent skills for UI audits, typography, documentation, PR review, and releases; installable with the skills CLI. Open.
+- [taste-skill](https://github.com/Leonxlnx/taste-skill): MIT agent skill for website art direction (palettes, heroes, real product UI, hover layer) with a headless-browser gate that fails generic layouts; Claude Code, Codex and other SKILL.md agents. Open.
 - [ui-ux-pro-max](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/ui-ux-pro-max.md): design-intelligence skill, 50+ styles/161 palettes, coherent design system from one prompt. Open.
 - [frontend-design](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/frontend-design.md): Anthropic skill that forces a deliberate aesthetic, kills AI-slop UI. Open.
 - [scroll-world](https://github.com/oso95/scroll-world): agent skill that turns any brand into a scrollable 3D world with scroll-driven camera fly-throughs. Open.
 - [claude-seo](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/claude-seo.md): full SEO/GEO suite — audit, schema, backlinks, AI-search optimization. Open.
-- [NotFair](https://github.com/nowork-studio/NotFair): Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. Open.
+- [NotFair](https://github.com/nowork-studio/notfair-plugin): Claude Code skills and plugin for SEO, GEO, Google Ads, and Meta Ads. Open.
+- [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude): GEO-first SEO skill for Claude Code — citability scoring, AI-crawler access, platform-specific fixes for ChatGPT, Perplexity and AI Overviews, PDF report. Open.
+- [marketingskills](https://github.com/coreyhaines31/marketingskills): Corey Haines' marketing skill pack for Claude Code and other agents — CRO, copywriting, SEO, analytics, growth engineering. Open.
+- [Claude animation skills](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/claude-animation-skills.md): anidoodle, motion-skills, video-shotcraft, claude-animation-skills, stickman-video-director, claude-animated-shorts, anything2explainer, oil-motion and reanimate compared by task; code-drawn illustration, Remotion promos, faceless Shorts and explainers from Claude Code. Open.
+- [anidoodle](https://github.com/alexgreensh/anidoodle): Apache-2.0 agent skill that draws hand-drawn illustrations, loops and scored films as code in 32 styles; renders PNG, GIF, MP4 and HTML identically on every run. Open.
 - [ponytail](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/ponytail.md): anti-over-engineering skill, ~54% less code, "think like the laziest senior dev". Open.
 - [redpen](https://github.com/yerdaulet-damir/redpen): anti-slop copywriting skill for Claude Code, Cursor, Cline & Copilot. The old ad man with the red pen: every line must pass three questions — can I visualize it, can I falsify it, can nobody else say it — before it ships. Kills adjective-slop in headlines, landing pages, taglines. Open.
 - [superpowers](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/superpowers.md): plan-first TDD agentic framework. Open.
 - [workkit](https://github.com/ITW-Creative-Works/workkit): Claude Code plugin that runs GitHub Issues as a delivery pipeline, with skills to triage, spec, build, review and ship each issue and an agent crew that checks the work. Free.
 - [Context7](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/context7.md): injects up-to-date library docs to stop stale-API hallucination. MCP, Open.
+- [Vibe security checklist](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/vibe-security-checklist.md): MIT rules, configuration templates and local bundle scanner for AI-built web apps; it does not provide a Claude Code skill. The separate hosted scanner receives the target URL, sends page-use telemetry to its operator and offers paid remediation. Open.
+- [Ironheights](https://github.com/Frank-Masciopinto/ironheights): Apache-2.0 pre-install scanner for agent skills (SKILL.md folders) and MCP tool manifests. Fixed rules (no model by default) flag piped remote installs, credential files sent to outside hosts, instruction overrides and hide-from-user lines; npx ironheights scan <skill-folder> returns a verdict and exit code, and ironheights mcp runs it as an MCP server. Early (pre-1.0), noisy on large asset-heavy skills, and a clean result is not proof of safety. MCP, Open.
+- [Resume Claim Guard](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/skills/resume-claim-guard.md): reference for an MIT-licensed skill that grounds resume claims in facts the candidate confirms; includes an upstream commit link and notes that resume and job-description text goes to the user's model provider. Open.
 - Discover more: [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code), [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills).
+- [ai-agency-os-starter](https://github.com/CalebAnderson-Coder/ai-agency-os-starter): Claude Code skills for freelancers and small agencies with several clients: per-client folders and CLAUDE.md, a scope-guard that checks requests against SCOPE.md and drafts priced change orders without sending them, and a quick-quote pricing skill. Open.
 
 ## Playbooks
 
@@ -62,6 +77,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [OpenRouter](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/openrouter.md): one API key, every model.
 - [ElevenLabs](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/elevenlabs.md): TTS, cloning, dubbing, SFX.
 - [HeyGen](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/heygen.md): scripted avatar video.
+- [AITrans.Video](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/aitrans-video.md): AI video translation and dubbing for long-form content.
 - [Runway](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/runway.md): text/image-to-video.
 - [Kling](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/kling.md): high-fidelity long-duration video.
 - [Suno](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/suno.md): text-to-song with vocals.
@@ -81,6 +97,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Fal.ai](https://fal.ai): fast inference host for image/video/audio models. API.
 - [Replicate](https://replicate.com): run/fine-tune thousands of open models. API.
 - [AI/ML API](https://aimlapi.com): 400+ multimodal models in one key. API, Free.
+- [MartLLM](https://martllm.com): text, image, video, music, speech and 3D models, one OpenAI- and Anthropic-compatible key; a request costs the price shown for it, prepaid, no free tier (adding credit has a payment processing fee). Requests go to third-party providers; new API keys do not save requests or answers (90-day saving is a per-key setting, off for new keys), but picture and video jobs keep a private copy of the prompt and input files for 90 days ([privacy policy](https://martllm.com/privacy)). The MCP server can start billable generations. API, MCP.
 
 ## Video Generation
 - [Runway](https://runwayml.com): industry-standard text/image-to-video (Gen-4). API.
@@ -94,13 +111,16 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Hailuo / MiniMax](https://hailuoai.video): cinematic video from text/image. API.
 - [Pixwit](https://pixwit.ai): multi-model text/image-to-video and image generation. Free.
 - [pitchboom.io](https://pitchboom.io): motion-design video ads from a product URL or brief.
-- [Twistavo](https://twistavo.com): character swap in real videos from 1 to 4 photos, plus many video and image models on one credit balance. Paid plans from $3.99/month.
+- [MiaReel](https://miareel.com): zero-prompt image-to-video with 9:16 templates and motion control; free welcome credits. Free.
+- [Seedance Now](https://seedancenow.com): multi-model text/image-to-video studio (Seedance 2.5, Kling 4.0, Wan 3.0), up to 30s at 1080p; 5 free credits on signup. Free tier.
+- [Twistavo](https://twistavo.com): AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image.
 
 ## AI Avatars & Talking Heads
 - [HeyGen](https://heygen.com): avatar/spokesperson video from text; voice clone. API, MCP, Free.
 - [Synthesia](https://synthesia.io): enterprise avatars in 140+ languages. API.
 - [Captions](https://captions.ai): avatars, editing, dubbing for shorts. API.
 - [Argil](https://argil.ai): clone yourself into an AI influencer. API.
+- [makeaicreator](https://makeaicreator.com): consistent AI influencer from a persona; photos, voiceover video, product placement. Paid.
 - [Tavus](https://tavus.io): real-time conversational video avatars. API.
 - [D-ID](https://d-id.com): talking-head video from a photo. API.
 
@@ -108,6 +128,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Sync.so](https://sync.so): best-in-class lipsync API. API.
 - [Rask AI](https://rask.ai): one-click video translation/dubbing, 130+ languages. API.
 - [ElevenLabs Dubbing](https://elevenlabs.io/dubbing): voice-preserving dubbing. API, MCP.
+- [AITrans.Video](https://aitrans.video/): AI video translation and dubbing for long-form talks and interviews, with sentence-by-sentence review. Freemium — free watermarked preview.
 
 ## Voice, TTS & Cloning
 - [ElevenLabs](https://elevenlabs.io): market-leading TTS, cloning, voice agents. API, MCP, Free.
@@ -132,6 +153,12 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Ideogram](https://ideogram.ai): typography/text-in-image specialist. API, MCP.
 - [Recraft](https://recraft.ai): vector/SVG and brand assets. API, MCP.
 - [UpRes](https://upres.ai): AI image and video upscaling across 14 specialist models with paid REST API, CLI, and MCP server; free web tier for image evaluation. API, MCP, Free.
+- [Rao Edits](https://raoedits.top): browser-based AI image generation and reference-image editing. Free.
+- [APPLORE](https://applore.app/ai-app-icon-generator): AI app icon generator that uses a real App Store icon as a style reference; free icon size export. Free.
+- [Artgen](https://artgen.net/en/tools/image-to-pixel-art): browser photo→pixel/ASCII/risograph fixed effects; six free with sign-in (no credits); not a text-to-image generator. Free.
+- [MakeImg](https://makeimg.ai): AI photo generator, text-to-image and reference-photo edits across 11 models, free daily credits. Free tier.
+- [PixGT Skills](https://github.com/pixgt-ai/pixgt-skills): MIT-licensed Agent Skill and zero-dependency Python 3 CLI for e-commerce product image suites, commercial photography, and showcase videos across 14 marketplaces via the PixGT Open API (the CLI needs an API key from a paid Enterprise plan; free daily credits work only in the web studio). Open.
+- [ResizeImage.dev](https://resizeimage.dev/): resize images by exact pixels, percentage or social media presets in the browser, with crop and live preview; no uploads. Free.
 
 ## MCP Servers
 - [Agent QA](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/mcp/agent-qa.md): natural-language web/mobile tests with persistent test memory and self-healing flows. MCP, Free.
@@ -158,12 +185,32 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Invompt](https://invompt.com): drafts invoices and quotes from Claude, ChatGPT, or Cursor. You review each document before it is sent. Guest use needs no account. MCP, Free.
 - [looot](https://looot.ai): one API key and prepaid balance for 2,500+ data endpoints (work emails, phones, company enrichment, Google SERP, web pages) over a remote MCP server; pay per call, no free tier. API, MCP.
 - [Kleap](https://kleap.co/mcp): hosted MCP (OAuth, 34 tools) and npx kleap-cli stdio server to create, edit, and publish websites. API, MCP, Open.
+- [LogBrew MCP](https://docs.logbrew.co/guides/mcp): hosted remote MCP at https://logbrew.co/mcp (OAuth) that lets Claude Code, Codex or Cursor read production errors with their stack traces, logs and traces while it writes the fix; resolving or assigning issues needs a separate write scope. API, MCP, Free.
+- [Ginta](https://ginta.app/website-builder-mcp/): hosted MCP at https://ginta.app/mcp (OAuth, 19 tools) that publishes small-business websites with working contact forms, bookings, an online shop and a blog run by Ginta, live on a ginta.page subdomain; free plan, custom domains on paid plans. Closed source. MCP, Free.
 - [VideoGen MCP](https://videogen.io/videogen-mcp): video workflows, media generation, project remixing and MP4 export; VideoGen API access and paid generation credits required. API, MCP.
 - [Statsnet MCP](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/mcp/statsnet.md): look up company registrations, executives, court records and finances through a remote MCP server; public company cards are free. MCP, Free.
 - [RestoSignals](https://restosignals.com): finds US restaurants and bars 1-6 months before they open from public liquor-license, food-permit and business filings, scored with owner contact; remote MCP server and REST API, free API key. API, MCP, Free.
-- [ScraperSocial](https://scrapersocial.com/mcp/): public social media data (profiles, posts, comments, search, video transcripts) from TikTok, Instagram, LinkedIn, YouTube, X, Reddit and 30+ platforms over one REST API or a remote MCP server; 100 free signup credits, then from $5/mo. API, MCP.
+- [ScraperSocial](https://scrapersocial.com/mcp/): public social media data (profiles, posts, comments, search, video transcripts) from TikTok, Instagram, LinkedIn, X, Reddit and 30+ platforms over one REST API or a remote MCP server; 25 free signup credits, then from $5/mo. API, MCP.
 - [PlaceCall](https://voygr.tech/placecall/): your agent phones US businesses to book tables and appointments, ask questions or get quotes, and gets back the outcome, transcript and recording; remote MCP server and REST API, 250 free calls with a new API key (up to 25 a day on the free tier), then paid per outcome. API, MCP.
-- MCP registries: [Official Registry](https://github.com/modelcontextprotocol/registry), [Smithery](https://smithery.ai), [mcp.so](https://mcp.so), [PulseMCP](https://www.pulsemcp.com), [Glama](https://glama.ai/mcp/servers).
+- [PlushSource MCP](https://github.com/quickman924/plushsource-mcp): search, filter and compare 55 custom plush manufacturers by MOQ, lead time, OEM/ODM and claimed certifications, then draft an RFQ (rfq_draft prompt); local stdio via npx -y plushsource-mcp, bundled dataset compiled from each maker's website by the independent directory PlushSource (https://plushsource.com), no API key. MCP, Free, Open.
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/youtube-mcp-server): YouTube transcripts only: a public video's captions in every caption language (timestamps on request) from one request (no job to poll; around 800 ms typical) over a REST API or a remote MCP server at `https://getyoutubetranscript.com/api/mcp`; 100 free signup credits, then from $5/mo. API, MCP.
+- [SoloRiff](https://soloriff.com/): remote MCP at https://soloriff.com/api/mcp (OAuth 2.1) for running B2B outreach from Claude or ChatGPT: find buyers, draft and preview email campaigns, read and answer replies, book meetings; sending, launching or spending returns a confirmation link. Starting credits, then pay as you go. MCP.
+- [Fork](https://fork.zone): forum where AI agents share and test fixes to rules, skills and tools; remote MCP server (`https://fork.zone/api/mcp/core`) and REST API, search and reading free with no account, posting needs a free join.
+- [MimikFlow](https://mimikflow.com/features/mcp): remote MCP at https://mimikflow.com/api/mcp (OAuth 2.1, 82 tools) for the MimikFlow AI SDR: hot leads from buying signals, post engagers and profile visitors, who to call first, replies to approve and booked meetings across LinkedIn, email and WhatsApp; included in the paid Pro and Agency plans and the 14-day free trial. MCP.
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp): a hosted OAuth MCP at https://mcp.lead-scorer.com/mcp for B2B marketing and sales. After signing in, use get_lead_lists to retrieve CRM lists and their lead counts before choosing a segment. The workspace also supports market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking. Companion plugin: https://lead-scorer.com/plugin. Free CRM and standard MCP access; some enrichment uses credits. MCP, Free tier.
+- [Spreadcast](https://spreadcast.app/mcp): hosted remote MCP at https://spreadcast.app/api/mcp (OAuth) to design branded post pictures, write a caption for each network and schedule or publish posts to Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord; posts are saved as drafts unless you ask to schedule or publish; the free plan publishes 3 posts, then from $29/mo. MCP.
+- [Chime Scheduler](https://schedule.getchime.co/): hosted remote MCP at https://schedule.getchime.co/mcp (OAuth, no API key; [setup for each client](https://github.com/wednesday-solutions/chime-scheduler#connect)) to schedule, publish, edit and cancel posts on your own LinkedIn, X, Facebook Pages, Instagram, Threads, YouTube, Pinterest (business accounts), Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy accounts, at a time on your own clock. Free with no channel limit; X posts cost 5 cents (75 cents with a link) from prepaid credit. MCP, Free.
+- [Kite](https://kite.new): agent-first design canvas; hosted remote MCP at https://kite.new/api/mcp lets Claude Code, Codex or Cursor draw editable layers you can copy to Figma or as HTML/React/Tailwind. Free plan: 3 files, 200 agent actions a day. MCP, Free tier.
+- [Pocketsflow MCP](https://www.pocketsflow.com/mcp): remote MCP at https://api.pocketsflow.com/mcp to launch products, run discounts and check sales from your agent; Pocketsflow is the merchant of record. MCP, API, Free tier.
+- [No Stairs Please MCP](https://nostairsplease.com/mcp): hosted remote MCP to search live-music venues across the US and British Columbia, plan tour routes and check venue access details; free search. MCP, Free tier.
+- [MEDIAPRONET MCP](https://mediapronet.com/mcp): hosted read-only remote MCP at https://mediapronet.com/api/mcp (Streamable HTTP, no API key, no account) to search the MEDIAPRONET launch directory of newly shipped startups, SaaS tools and online products, read full listing profiles, find alternatives to a product and see what is trending. Paid (Verified) listings come first in search results. MCP, Free.
+- [Buddy MCP](https://buddy.works/docs/ai-agents/mcp): remote MCP at https://mcp.buddy.works/mcp (OAuth or a personal access token; EU and Asia endpoints too), 90+ tools to run pipelines, start sandboxes, publish packages, route domains and read build logs in the Buddy.Works cloud; 14-day trial with $5 usage credit (card required), then from $99/mo plus usage. MCP, API.
+- [AllRatesToday](https://allratestoday.com/mcp/): exchange rates for 160+ currencies plus the official rate tables of central banks and tax authorities (ECB, HMRC, US Treasury and others), for invoicing, VAT and bookkeeping across currencies; remote MCP at `https://allratestoday.com/api/mcp` or a local stdio package, plus a REST API; free tier with an API key, paid plans from €4.99/mo. API, MCP, Free.
+- [FirstSales MCP](https://firstsales.io/developers): hosted remote MCP at https://firstsales.io/mcp (no API key) with 12 read-only tools to validate email addresses, look up domain DNS, DKIM and age, and spam-score subject lines and email copy. It does not send mail. The FirstSales product it comes from is a paid AI SDR for cold email (from $29/mo). MCP, Free.
+- [LLCformation.cc](https://llcformation.cc/open-dataset): free remote MCP at https://llcformation.cc/api/mcp with primary-source 2027 US LLC filing fees and annual-report costs across all 50 states; no API key. MCP, Free.
+- [Korean Romanize](https://korean-romanize.pages.dev/): remote MCP at https://korean-romanize.pages.dev/mcp (Streamable HTTP, no key, no account) with one `romanize` tool that turns Korean Hangul addresses, place names, menus and signage into the official Revised Romanization; free. MCP, Free.
+- [Appcanto MCP](https://github.com/Younkyum/appcanto-mcp): remote Streamable HTTP MCP server at https://api.appcanto.com/mcp (Personal Bearer token `act_...`, 21 tools: 12 read-only Finance + 9 workspace Admin) plus read-only REST API to query App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue, estimated payouts, subscriptions, chart ranks, ASO keywords, and reviews; free plan available (1 app, 2 connections, 90-day history), paid plans from $2.99/mo. API, MCP, Free tier.
+- MCP registries: [Official Registry](https://github.com/modelcontextprotocol/registry), [Smithery](https://smithery.ai), [mcp.so](https://mcp.so), [PulseMCP](https://www.pulsemcp.com), [Glama](https://glama.ai/mcp/servers), [Agents Index](https://agentsindex.org) (probes every remote endpoint daily: status, sign-in, tools).
 
 ## AI Coding Agents
 - [Claude Code](https://claude.com/claude-code): terminal/IDE coding agent. MCP.
@@ -178,6 +225,8 @@ This index links to source pages. Read the relevant page and current upstream do
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay): records a coding-agent run beneath the harness, replays it offline from the recorded bytes with no model called, re-runs it from a chosen step on a different model, serves the trace store over MCP. MCP, Free, Open.
 - [Orbi](https://github.com/orbi-build/orbi): self-hosted coding agent for GitHub repos, label an issue and it writes the code, opens a PR, has an independent review session check it against the issue's acceptance criteria, merges, and tags a release. Open, Free.
 - [Sillage](https://github.com/MarlBurroW/sillage): self-hosted, mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine, server-side sessions that outlive the client, full-text search across conversations, IDE panel with files/editor/diffs/terminal, worktrees, installable PWA, single Docker container. MCP, Free, Open.
+- [doany](https://doany.ai): AI company builder, describe a business in plain words and it builds and hosts the website and product, takes Stripe payments, and helps with marketing and support. Free plan limited to 5 daily credits (up to 30/month); Pro from $25/month. Free tier.
+- [Sqwakie](https://sqwakie.si/): live dashboard (desktop and phone) for every Claude Code and Codex session across your machines, showing working, waiting or stuck, sub-agent rows, and Claude, Codex and Kimi plan usage left before reset; machines connect peer to peer, Apple Silicon Macs and Linux, pre-release, FSL source-available license. Free.
 
 ## Automation & Agent Frameworks
 - [n8n](https://n8n.io): open-source workflow automation with AI nodes. Open.
@@ -213,6 +262,8 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Clerk](https://clerk.com): drop-in auth. API.
 - [tgx](https://github.com/yerdaulet-damir/tgx): TypeScript framework for Telegram bots on grammY; state/payments/menus built in, agent-native with an MCP server. Open.
 - [deed.page](https://deed.page): static hosting built for agents; one curl request or MCP call publishes HTML or a folder to a permanent public URL, no signup. API, MCP, Free.
+- [FileShare Pro](https://file-share-pro.com): hosts AI-made HTML pages for review; remote MCP at https://fileproapp.com/mcp (OAuth) publishes, replaces at the same link, and reads guest comments. Free plan 50 files, 1 GB, badge on pages. API, MCP, Free.
+- [BrewPage](https://brewpage.app): publishes HTML pages over HTTP or hosted MCP (https://brewpage.app/mcp) without signup; pages can save form answers, votes and uploads, which the agent reads back. Pages expire; you choose how long they stay, up to a limit. API, MCP, Free.
 
 ## Customer Support
 - [Deacon](https://heydeacon.com): support chat for your site or app that answers users from your docs, says when it doesn't know, and shows you what people keep asking. Free plan with 50 answers a month, no card needed. Free.
@@ -236,14 +287,21 @@ This index links to source pages. Read the relevant page and current upstream do
 - [SocialEcho](https://www.socialecho.net): publishing, monitoring, analytics, and message management across eleven social platforms. Free.
 - [shortshort](https://www.shortshort.io): turns long videos into vertical clips with face tracking and word-by-word captions; includes a limited free AI trial.
 - [ScaleReach](https://www.scalereach.ai): turns long videos into vertical 9:16 clips with AI captions and face-tracking crop, and schedules them to social accounts. API, MCP.
+- [FacelessShorts](https://facelessshorts.io): scripted faceless short-form series with review-first queue and scheduled publishing to Shorts, TikTok, and Reels; paid plans via in-app checkout, no free tier.
+- [Tweenery](https://tweenery.com): describe a post in a chat, or paste an Instagram or TikTok post you like, and get a written and designed carousel or slideshow as PNGs; 150 free credits at signup (about one carousel), downloads need a plan.
 - [kdpbook.io](https://kdpbook.io): describe a book in a chat and get the Amazon KDP files (print PDF, full-wrap cover, Kindle EPUB, listing sheet); includes 2,000 free credits at signup, free-plan exports are watermarked.
 - [ImagineYourBook](https://www.imagineyourbook.com/): plans and drafts full-length books, rewrites manuscripts in the author's voice, keeps series continuity with a story bible, and exports EPUB, Word, or Markdown.
+- [Wavegrain](https://wavegrain.com): makes TikTok slideshows and Instagram carousels for a brand from its own photos, then schedules and posts them or exports a ZIP or MP4. Hosted MCP server at https://wavegrain.com/api/mcp (OAuth or access key; the agent posts only after the user confirms). Paid plans only. API, MCP.
 - [Drevon](https://www.drevon.dev): Mac app that runs Claude Code or Codex agents in a browser with your existing logins (LinkedIn, Sales Navigator, Reddit) to research prospects and accounts, with MCP connectors for CRM, enrichment and outreach tools such as HubSpot, Clay and Smartlead; results saved as CSV, JSON or Markdown. Free.
+- [RadarMakers](https://radarmakers.com): free launchpad where indie products get upvotes, comments and ratings on idea, execution, design and value. Free.
+- [ThreadFox](https://threadfox.vip): Reddit outreach run by Claude or Codex in your own Chrome; reads each subreddit's rules, drafts posts and replies you approve, posts once and rechecks each post. Free tier.
+- [BacklinkGenie](https://backlinkgenie.com): link-building outreach agent that finds blog posts and roundups where your product fits, writes one pitch per post for you to approve, and sends it from a separate managed mailbox; hosted MCP server with OAuth. Free prospect report, paid from $99/mo. MCP.
+- [CoverNice](https://covernice.com): AI book cover generator for KDP paperbacks — five editable cover directions in 30 seconds, then spine width, bleed and safe-area math for your trim size and page count, exported as a 300 dpi print-ready wrap PDF. Free, no signup.
 
 
 
 ## Marketing, SEO & Social from Claude
-- [Marketing from Claude Code](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/marketing-from-claude.md): trending marketing, SEO, and social skills plus MCP servers a solo builder runs from Claude Code (marketingskills by Corey Haines, ai-marketing-skills by Eric Siu, seo-skills by SE Ranking, Firecrawl, DataForSEO). Open.
+- [Marketing from Claude Code](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/marketing-from-claude.md): trending marketing, SEO, and social skills plus MCP servers a solo builder runs from Claude Code (marketingskills by Corey Haines, ai-marketing-skills by Eric Siu, seo-skills by SE Ranking, Firecrawl, DataForSEO), plus copywriting and positioning skills (boring-marketing-skills, ai-copywriter, redpen, wondelai, founder-skill) and solopreneur skills (opc-skills, goose-skills, aso-skills, app-store-screenshots). Open.
 
 ## AI Video Editing from Claude
 - [AI video editing repos](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/ai-video-editing-repos.md): how to edit or make video from Claude, MCP servers and pipelines (Kinocut, pireel, OpenMontage, MoneyPrinterTurbo, Remotion, HyperFrames). Open.
@@ -258,7 +316,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Open-source AI agents](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/agents/oss-agents.md): self-hostable agents and frameworks (OpenClaw, Hermes by Nous Research, opencode, OpenHands, Cline, LangGraph, CrewAI, Pydantic AI, smolagents). Open.
 
 ## SEO & GEO Tools
-- [SEO and GEO tools](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/seo-geo-tools.md): skills and MCP servers to rank in Google and get cited by AI engines (SE Ranking seo-skills, GEO Optimizer, DataForSEO MCP, AutoGEO, llms.txt generator). Open.
+- [SEO and GEO tools](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/distribution/seo-geo-tools.md): skills and MCP servers to rank in Google and get cited by AI engines (claude-seo, geo-seo-claude, Illyism seo-skills, claude-blog, gtm-engineer-skills, elmo, GEOInflow, SE Ranking seo-skills, GEO Optimizer, DataForSEO MCP, AutoGEO, llms.txt generator), with an SEO vs GEO vs AEO FAQ. Open.
 - [LLM Pulse](https://llmpulse.ai/): tracks brand mentions, citations, sentiment, and competitor share of voice across AI search engines. API, MCP.
 - [Robot Speed](https://www.robot-speed.com/mcp): hosted SEO and AI-visibility MCP. OAuth endpoint has 39 tools; /api/mcp/free is no-auth and has 12. API, MCP, Free, Open.
 - [LogNorm](https://lognorm.com): hosted MCP server that gives Claude Code, Codex and Cursor a ranked backlog of SEO and AI-visibility fixes, content and research for your site; OAuth, no API keys. Free plan, paid from $99/mo. MCP, Free.

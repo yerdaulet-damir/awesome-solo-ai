@@ -59,4 +59,4 @@ HeyGen's MCP availability makes it the better choice for automated pipelines —
 - [build/your-own-ai-voice-app.md](./your-own-ai-voice-app.md) — deeper dive into the voice generation layer
 
 ---
-_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). The AI stack solo builders feed to Claude Code._
+_Part of [Awesome Solo AI](../README.md) — curated by [Yerdaulet Damir](https://yerdaulet.xyz). Open-source tools, agent skills and guides for Claude Code, Codex, Gemini CLI and Cursor._
