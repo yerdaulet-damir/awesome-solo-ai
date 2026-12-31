@@ -78,6 +78,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [ElevenLabs](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/elevenlabs.md): TTS, cloning, dubbing, SFX.
 - [HeyGen](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/heygen.md): scripted avatar video.
 - [AITrans.Video](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/aitrans-video.md): AI video translation and dubbing for long-form content.
+- [VideoTranslator.org](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/videotranslator.md): pay-as-you-go AI video translation, bilingual subtitles, and 31-language AI dubbing with Remote MCP.
 - [Runway](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/runway.md): text/image-to-video.
 - [Kling](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/kling.md): high-fidelity long-duration video.
 - [Suno](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/tools/suno.md): text-to-song with vocals.
@@ -128,6 +129,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Rask AI](https://rask.ai): one-click video translation/dubbing, 130+ languages. API.
 - [ElevenLabs Dubbing](https://elevenlabs.io/dubbing): voice-preserving dubbing. API, MCP.
 - [AITrans.Video](https://aitrans.video/): AI video translation and dubbing for long-form talks and interviews, with sentence-by-sentence review. Freemium — free watermarked preview.
+- [VideoTranslator.org](https://videotranslator.org/): pay-as-you-go AI video translation, bilingual SRT/ASS subtitles, and 31-language AI dubbing (up to 2h / 2 GB), from $2 non-expiring credits. MCP, Free tools.
 
 ## Voice, TTS & Cloning
 - [ElevenLabs](https://elevenlabs.io): market-leading TTS, cloning, voice agents. API, MCP, Free.
