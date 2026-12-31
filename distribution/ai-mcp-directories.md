@@ -32,6 +32,8 @@ Prepare the server name, a working setup guide, transport, authentication method
 
 Check for an existing listing or open submission. Give the maintainer one factual sentence, a working link, setup instructions and an accurate explanation of free access, trials and paid requirements. Disclose your affiliation with the project.
 
+Before you write an entry for an awesome list, check that it still adds entries from outsiders. Open its closed pull requests and look for new entries from other people that were merged in the last month. If you find none, look at how the latest entries got in. Some lists take issues, and some maintainers close the pull request and add the entry themselves. In [57 LinkBunny submissions](https://getlinkbunny.com/articles/saas-github-lists) up to 30 December 2026, 23 were added, and the slowest took 17 days. Another 20 were still open after waiting longer than that.
+
 For a tool submission, include an example someone can reproduce. For an awesome list, make sure readers can navigate the categories and reach the linked resources. After publication, compare referral visits and new stars with your previous baseline; a merged submission alone does not measure readership.
 
 [Back to Awesome Solo AI](../README.md)
