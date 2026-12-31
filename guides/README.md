@@ -21,6 +21,7 @@ Got stuck on a step? A correction or an example you ran is a useful first contri
 
 - [Automations without code](automations-without-code.md)
 - [Self-hosted analytics](self-hosted-analytics.md)
+- [Give a coding agent a page list to check a returned PDF](check-returned-pdf.md)
 
 ## Customer support
 

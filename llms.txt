@@ -27,6 +27,7 @@ This index links to source pages. Read the relevant page and current upstream do
 - [Self-hosted analytics](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/self-hosted-analytics.md): Web, product and LLM analytics options, with deployment and agent integration references.
 - [Podcasts and learning](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/podcasts-and-learning.md): Podcast and learning resources for solo builders.
 - [Answer users' questions from your docs with a support chat](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/support-chat-from-docs.md): Giving a hosted support chat a few docs, testing a question they cover and one they don't, then turning the missed question into a docs update and a reply. Worked example with Deacon's free plan.
+- [Give a coding agent a page list to check a returned PDF](https://github.com/yerdaulet-damir/awesome-solo-ai/blob/main/guides/check-returned-pdf.md): Compare two local PDFs against the author’s permitted page list and give the agent counts instead of artwork.
 
 ## Coding-agent skills and plugins
 - [DESIGN:OS CLI](https://github.com/jangtrinh/design-os): FREE, source-available (PolyForm Shield) design CLI for Claude Code, Codex and Antigravity (npm ease-design, tested on v0.7.2). ui init adds /ui:* commands and skills to the agent; ui gate checks generated HTML for layout, accessibility, taste and copy in one verdict. Free.
