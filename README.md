@@ -203,6 +203,7 @@ Spokesperson and presenter video from a script — no camera, no studio.
 - [Rask AI](https://rask.ai) — one-click video translation and dubbing for 130+ languages. 🔌
 - [ElevenLabs Dubbing](https://elevenlabs.io/dubbing) — voice-preserving dubbing across 30+ languages. 🔌 🧩
 - [AITrans.Video](tools/aitrans-video.md) — AI video translation and dubbing for long-form talks and interviews, with sentence-by-sentence Studio review. Freemium — free watermarked preview / Plus $16.99/mo / Pro $49.99/mo.
+- [VideoTranslator.org](tools/videotranslator.md) — pay-as-you-go AI video translation, bilingual SRT/ASS subtitles, and 31-language AI dubbing (up to 2h / 2 GB) with free 2-min previews and $2 non-expiring credit packs. 🧩 🆓
 
 ## Voice, TTS & Cloning
 
