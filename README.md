@@ -280,6 +280,7 @@ Model Context Protocol servers let your agent *do things*, not just chat. These 
 - [VideoGen MCP](https://videogen.io/videogen-mcp) — create videos, generate media, remix projects and export MP4s; requires VideoGen API access and paid generation credits. 🔌 🧩
 
 - [Statsnet MCP](mcp/statsnet.md) — look up company registrations, executives, court records and finances through a remote MCP server; public company cards are free. 🧩 🆓
+- [Public Data Desk MCP](https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp) — local MCP server for Node.js 18 or newer, with no API key, that searches SAM.gov contract opportunities, Grants.gov grants, USAspending awards, and the CMS NPI Registry for US healthcare providers. Optional paid tools run Public Data Desk Apify actors with the user's own Apify token and are billed by Apify per result. 🧩 🆓 🔓
 
 - [RestoSignals](https://restosignals.com) — finds US restaurants and bars 1-6 months before they open from public liquor-license, food-permit and business filings, scored with owner contact; remote MCP server and REST API, free API key. 🔌 🧩 🆓
 - [ScraperSocial](https://scrapersocial.com/mcp/) — public social media data (profiles, posts, comments, search, video transcripts) from TikTok, Instagram, LinkedIn, X, Reddit and 30+ platforms over one REST API or a remote MCP server; 25 free signup credits, then from $5/mo. 🔌 🧩
